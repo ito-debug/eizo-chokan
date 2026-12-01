@@ -1,6 +1,16 @@
 {
  "issues": [
   {
+   "date": "2026-12-02",
+   "lead": "直近48時間で内容を確認できた新しい記事は、今回はありませんでした。検索に出た映像生成AIの料金・提供の記事を2本開きましたが、DreaminaのクレジットはRedditを原典とする日付のない記事、RunwayでのMiniMax H3は7月31日付の記事で、どちらも直近の動きではないため載せていません。イベント一覧の追加・削除はなく、登録どおり、XR Kaigi 2026は今日12月2日まで、Tokyo Immersive Film Festival 2026は12月4日から、Fête des Lumières 2026は12月5日からの予定です（SIGGRAPH AsiaとTokyo Immersiveの公式ページは取得が通らず、内容の更新は未確認です）。",
+   "counts": {
+    "genai": 0,
+    "spatial": 0,
+    "tools": 0,
+    "studio": 0
+   }
+  },
+  {
    "date": "2026-12-01",
    "lead": "直近48時間で内容を確認できた新しい記事は、今回はありませんでした。ComfyUIのGitHubのリリース一覧を開いたところ、先頭（Latest表示）はv0.46.0（11月18日）で、11月28日号に載せたv0.46.1・v0.46.2は読めた範囲に見当たらず、公式ドキュメントとの食い違いは解消できていません。イベント一覧の追加・削除はなく、登録どおり、12月1日からSIGGRAPH Asia 2026、4日からTokyo Immersive Film Festival 2026、5日からFête des Lumières 2026が始まる予定です（今回は公式ページを開いていません）。",
    "counts": {
