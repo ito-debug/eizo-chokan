@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-02T23:00:46.000Z",
+ "lead": "Tokyo Immersive Film Festival 2026が明日12月4日（金）に始まります（6日まで、入場無料・事前予約制）。東京大学の公式ページ（10月21日掲載、11月17日更新）で、申込の受付は12月6日までであること、カンヌのイマーシブ部門グランプリ作品「KATABASIS」の監督の来日が決まったことを確認しました。お台場のTokyoBay Light Wish（12月10〜31日）をイベントに追加しました。映像生成AIと制作ツールでは、直近48時間で内容を確認できた新しい発表はありませんでした。",
+ "items": [
+  {
+   "id": "20261203-01",
+   "cat": "spatial",
+   "top": false,
+   "hero": true,
+   "title": "Tokyo Immersive Film Festival、明日12月4日開幕",
+   "summary": "東京大学の公式ページ（10月21日掲載、11月17日更新）によると、会期の表記は12月4日（金）11時から6日（日）19時30分まで、会場は東京大学生産技術研究所のS棟ホール・ギャラリーです。入場は無料で事前予約制、申込の受付は2026年12月6日までと書かれています（各日の時間帯の記載はなく、住所は同研究所のアクセスページへのリンクのみです）。今年のカンヌ国際映画祭のイマーシブ部門でグランプリを受賞した「KATABASIS」の上映と、監督Ugo Arsac氏の来日が決まったとあり、ヴェネツィア国際映画祭の出品作や東京藝術大学の作品も上映予定とされています（作品の一覧は書かれていません）。",
+   "memo": "定員や満席の状況はページに書かれていません。行く場合は、先に予約ページで空き状況を確認してください。",
+   "source": "東京大学（共催）公式ページ",
+   "url": "https://www.u-tokyo.ac.jp/focus/ja/events/z0205_00241.html",
+   "published": "2026-10-21",
+   "checked": "primary"
+  },
+  {
+   "id": "20261203-02",
+   "cat": "spatial",
+   "top": false,
+   "hero": false,
+   "title": "お台場でTokyoBay Light Wish、12月10〜31日",
+   "summary": "お台場のシンボルプロムナード公園などで、入場無料のイルミネーション「TokyoBay Light Wish」が12月10日から31日まで開かれると、PR TIMESと公式サイトをもとにしたMATCHA（日本語版）の記事が伝えています。12月10日は噴水前エリアとウエストパークブリッジが先に開き、高さ約40mの光のツリー（DREAM WISH TREE）を含む全エリアは12月18日からです。ツリーは15分に1回、音楽と連動する約3分のショーを行うほか、スマートフォンで参加するAIアートや、セントラル広場の大型ビジョンでの短編アニメ上映が挙げられています。開催時間は17:00〜22:00で、コンテンツによって異なる場合があるとされ、記事に公開日の記載はなく、直近の新着かは確認できていません。",
+   "memo": "ツリーのショーは12月18日からのエリアで、10日の先行オープンには含まれません。先に見に行く場合は注意してください。",
+   "source": "MATCHA（日本語版）",
+   "url": "https://matcha-jp.com/jp/27903",
+   "published": "",
+   "checked": "secondary"
+  }
+ ],
+ "quiet": [
+  "Kling：検索に出たのはKling O1・2.6・3.0の発表時の記事（The Decoder、eWeek、No Film Schoolなど）と配信記事が中心で、Kling公式の新しい発表は確認できませんでした。開いていません。",
+  "Google Veo / Gemini Omni：検索に出たのは5月の発表時の記事（9to5Google、Engadget、The Next Web、Decrypt、Google日本語ブログなど）が中心です。Google Workspace Updatesの記事が1本あり、見出しに「November 5, 2026」、URLに「gemini-omni-12-flash-now-in-vids」とありますが、開いておらず、中身は未確認です。直近48時間の新しい発表は確認できませんでした。",
+  "Runway / Seedance / MiniMax H3 / Wan：検索に出たのは、SCMP（MiniMax H3の価格とオープンウェイトを伝える見出し）、The Decoder（MiniMax H3がAI動画ランキングで首位とする見出し）、iLoungeの3モデル比較、Atlas Cloud、fal.ai、invideoの比較記事などで、いずれも開いておらず、日付と中身は未確認です。検索結果にRunway公式のページは出ませんでした。",
+  "料金・クレジット・提供終了：検索に、Sora 2とVideos APIが2026年9月24日に終了するとする記事（dev.to、見出しの日付）、Dreamina（aiweeklyの既出記事）、ComfyUIのPartner Nodes料金ページ、Higgsfield・invideo・Luma・Stability AIなどの料金ページが出ましたが、どれも開いておらず、日付と中身は未確認です。Sora 2の件は見出しの日付が9月で、直近の動きではありません。Vrewの12月1日の切り替えは、今回も確認していません。",
+  "ComfyUI / TouchDesigner：検索に、ComfyUIの公式ドキュメント更新履歴とGitHubのリリース一覧、TouchDesignerの公式リリースノートが出ました。ComfyUIの更新履歴は開こうとしましたが、取得の許可確認が時間切れで読めていません。新しい更新は確認できず、11月28日号のv0.46.1・v0.46.2とGitHub先頭のv0.46.0の食い違いも、今回は解消できていません。",
+  "After Effects / Premiere Pro：検索に出たのは、Adobeの公式ブログ（URLの日付が1月20日と9月8日）、Premiereの「What's new」ページ、No Film School、Pro Video Coalition、Fstoppersの記事などで、開いておらず、直近の更新は確認できませんでした。",
+  "国内のプロジェクションマッピング：検索に出たのは、大阪市中央公会堂（既掲載）、koubo.jpの都庁の記事（見出しに「『東京変容紀』2月19日公開」とあり、年は未確認）、松本城の2025-2026の記事、URLの日付が2025年12月1日のPR TIMES系の記事などで、新しい催しは見つかりませんでした。お台場のTokyoBay Light Wishは、上の記事とイベント一覧に加えました。",
+  "イマーシブ・ライトフェスティバル：検索に、l-tikeのチケットページ（URLに yoyogiforestoflights とあります）と、2026年5月のTokyo Lightsの記事（Time Out Tokyo、SVC。開催済み）、2025年のLight Up Macaoの記事などが出ました。l-tikeのページは開いておらず、会期と中身は未確認です。",
+  "チームラボ・ネイキッド・WOW・ライゾマティクス・Moment Factory・d'strict：検索に出たのは、チームラボの報道発表の年別一覧（2025年）、日付の見える範囲で2022〜2025年のチームラボの記事、Moment Factoryの過去のプロジェクト紹介（AURA Invalides、Arbora Luminaなど）で、いずれも開いておらず、日付を確認できた直近の新作や発表はありませんでした。",
+  "九州・福岡：検索に出たのは、立花幻想夜（福厳寺）の既存のクロスロードふくおかのページ、昨年（2025）のFukuoka Lights Festivalと博多旧市街ライトアップウォークの記事、大濠公園 日本庭園「世解 SEKAI」のページなどで、新しい催しは確認できませんでした。世解 SEKAIは、イベント一覧のURL（event/16341）のページ見出しが「【営業終了】大濠公園 日本庭園 宙SORA」で、「世解SEKAI」の見出しは別のURL（event/17314）で出たため、一覧のURLをそちらに差し替えました（どちらも開いていません）。",
+  "イベント一覧の日程：XR Kaigi 2026は昨日12月2日に終了、SIGGRAPH Asia 2026は今日12月3日が会期中（4日まで）、Fête des Lumières 2026は12月5日から、大阪市中央公会堂のプロジェクションマッピングは12月11日からと、登録の日程では続きます。SIGGRAPH Asiaの公式ページは、取得の許可確認が時間切れで読めておらず、内容の更新は未確認です。終了日が14日以上前のイベントはなく、外したものはありません。"
+ ],
+ "limits": "検索12回、ページを開く回数6回の上限を使い切りました（直接のWebFetchが使えず、取得は別のエージェント経由で、ページの抽出・要約を含みます）。6回のうち4回は取得の許可確認が時間切れで読めていません：SIGGRAPH Asia 2026の公式ページ、Tokyo Immersive Film Festivalの公式サイト、ComfyUIの公式ドキュメントの更新履歴、TokyoBay Light Wishの公式サイト。読めたのは、MATCHA（お台場の記事）と東京大学のTokyo Immersive Film Festivalのページの2つです。次のことは確認できていません：TokyoBay Light Wishの公式サイトでの会期・時間・内容と、MATCHAの記事の公開日、Tokyo Immersive Film Festivalの各日の時間帯と作品の一覧、SIGGRAPH Asia 2026の公式での最新情報、ComfyUIのv0.46.1・v0.46.2が公式に載っているか（食い違いが残っています）、Kling公式での新しい発表、Veo / Gemini Omni・Runway・MiniMax H3・Seedance・Wanの直近の動き、Gemini Omni 1.2 FlashのVids対応の記事の中身、Dreamina・Vrewなどの料金変更の実施、After Effects・Premiere Pro・TouchDesignerの公式の更新履歴、チームラボの報道発表一覧、ネイキッド・WOW・ライゾマティクス・一旗・d'strict・Moment Factoryの新しい動き、代々木の光の催し（l-tike）の中身、大濠公園 世解 SEKAIの公式での会期、都庁の新作上映（11月20日開始予定）が実際に始まったか、Arte Museum Nagoya・Ancestra Luminaが実際に開いたか、福岡・九州の新しい催し、X（Twitter）上の発表。検索結果はタイトルとURLだけで、本文の日付を確かめられないものが多くありました。画像：お台場のイベントの画像は、MATCHAのページに書かれていたog:imageのURLをそのまま使いました（写っているものは確認していません）。Tokyo Immersive Film Festivalの記事には東京大学のページのog:imageのURLがありましたが、何が写っているか確認できず、人物写真の可能性を除けないため、使っていません。"
+}
