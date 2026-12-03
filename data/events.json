@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "id": "inter-bee-2026",
-   "title": "Inter BEE 2026",
-   "kind": "展示会",
-   "area": "kanto",
-   "place": "千葉・幕張メッセ",
-   "start": "2026-11-18",
-   "end": "2026-11-20",
-   "summary": "映像・放送・音響・照明・ライブイベントなどを扱うメディア総合イベント。18日と19日は10:00〜17:30、20日は17:00まで。入場無料で、来場登録が必要です。",
-   "source": "Inter BEE 公式",
-   "url": "https://www.inter-bee.com/ja/",
-   "checked": "primary",
-   "addedAt": "2026-11-14T02:20:00.000Z",
-   "updatedAt": "2026-11-14T02:20:00.000Z"
-  },
-  {
    "id": "tokyo-night-light-heralbony",
    "title": "都庁プロジェクションマッピング 新作「Expanding distinctiveness -拡張する異彩-」",
    "kind": "上映",
@@ -410,6 +395,21 @@
    "image": "https://resources.matcha-jp.com/original/2026/11/18-275050.webp",
    "addedAt": "2026-12-02T23:00:46.000Z",
    "updatedAt": "2026-12-02T23:00:46.000Z"
+  },
+  {
+   "id": "xmas-gate-park-fukuoka-daimyo-2026",
+   "title": "クリスマスゲートパーク in 福岡大名ガーデンシティ",
+   "kind": "イルミネーション",
+   "area": "kyushu",
+   "place": "福岡大名ガーデンシティ・パーク/ステージ（福岡市中央区大名）",
+   "start": "2026-11-13",
+   "end": "2026-12-25",
+   "summary": "MATCHA（日本語版）の記事（開催前の情報で、公開日の記載はありません）によると、会期は2026年11月13日から12月25日まで、入場は無料、営業時間は平日17:00〜22:00、土・日・祝日12:00〜22:00です（12月13日は13:00〜22:00、24日・25日は12:00〜22:00）。会場を囲む360度のイルミネーションと、乗れる馬車のイルミネーションが挙げられ、今年で4回目と書かれています。記事にプロジェクションマッピングという語はありません。公式サイト（christmas-advent.jp）は今回開けておらず、公式での確認が必要です。",
+   "url": "https://matcha-jp.com/jp/27785",
+   "source": "MATCHA（日本語版）",
+   "checked": "secondary",
+   "addedAt": "2026-12-03T22:59:36.000Z",
+   "updatedAt": "2026-12-03T22:59:36.000Z"
   }
  ]
 }
