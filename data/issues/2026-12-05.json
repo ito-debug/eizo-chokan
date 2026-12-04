@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-04T22:55:35.000Z",
+ "lead": "TouchDesignerの公式ビルドが2025.33500（12月2日付）になり、Sphere POPのテクスチャ座標やquad reprojectionまわりに、既存プロジェクトに影響しうる変更があります。リヨンのFête des Lumièresは今日12月5日（現地時間）に始まり、市の公式ページに5〜8日の公共交通（TCL）の乱れの告知が出ています。松本城のプロジェクションマッピング（12月12日開幕）をイベントに追加し、映像生成AIでは直近48時間の新しい発表を確認できませんでした。",
+ "items": [
+  {
+   "id": "20261205-01",
+   "cat": "tools",
+   "top": true,
+   "hero": true,
+   "title": "TouchDesigner公式ビルド2025.33500が公開",
+   "summary": "Derivativeの公式リリースノートによると、12月2日付で公式ビルドが2025.33500になりました（一つ前は9月1日の2025.33230）。Color Mix POPとDelaunay POPが加わり、Point File In POPがGaussian Splatに対応しました。Blackmagic機器は音声が64chまで使え、ST2110 Out TOPはBlackmagic機器での同期出力に対応しました。Pythonは3.11.18に上がりました。",
+   "memo": "Sphere POPはテクスチャ座標と点の位置が変わり（旧挙動は「Legacy Orientation」）、Palette:quadReprojectの画面形状はPOPベースになりました。球体への貼り込みやquad reprojectionを使う案件は、本番機を更新する前に別環境で見え方を確認してください。",
+   "source": "Derivative 公式リリースノート",
+   "url": "https://derivative.ca/UserGuide/Release_Notes",
+   "published": "2026-12-02",
+   "checked": "primary"
+  },
+  {
+   "id": "20261205-02",
+   "cat": "spatial",
+   "top": false,
+   "hero": false,
+   "title": "リヨン光の祭典が開幕、公共交通に乱れの告知",
+   "summary": "リヨン市の公式ページによると、Fête des Lumières 2026は12月5日〜8日（現地時間）の4夜で、27作品です。同ページには直前のお知らせとして、労働争議の影響で5〜8日はTCL（市の公共交通）の運行が乱れると出ています。点灯は5・7・8日が19:00〜23:00、6日が18:00〜22:00と専門媒体LightZoom Lumièreに書かれています（公式の同ページに時間の記載はありません）。11月27日号からの新しい点は、会期の開始と交通の告知です。",
+   "memo": "現地で作品を見る・撮る予定がある場合は、当日のTCLの運行情報を確認し、移動時間に余裕を持ってください。",
+   "source": "リヨン市 公式",
+   "url": "https://www.lyon.fr/node/952681",
+   "published": "",
+   "checked": "primary"
+  },
+  {
+   "id": "20261205-03",
+   "cat": "spatial",
+   "top": false,
+   "hero": false,
+   "title": "リヨン光の祭典の映像投影作品と会場",
+   "summary": "LightZoom Lumièreの作品表で、制作クレジットに映像マッピング祭（Rencontres Audiovisuelles de Lille）の名があるのは、サン・ポール駅の「Nouvelle vague」（Svitlana Reinishほか2名）とサン・ジャン大聖堂の「S.E.P.T.E.M.」（Julia Shamsheieva）です。ほかに映像投影を使うと紹介されている作品に、グロレ地区の「Echoes of Ice」（Philipp Frank）、Pôle Pixelで360度投影を行う「Saint-Saëns, le Carnaval immersif」（Étienne Guiol、2027年1月3日まで）があります。全体は27作品・20会場です。記事は11月19日公開で、本文の更新日は12月2日、ページの更新日時情報は12月3日と1日ずれています。",
+   "memo": "専門家向けのLyon Creative Lighting Forum（LUCI協会）が12月7・8日に開かれると、同じ記事にあります。",
+   "source": "LightZoom Lumière",
+   "url": "https://www.lightzoomlumiere.fr/evenement/fete-des-lumieres-2026-lyon-rallume-le-coeur-des-lyonnais/",
+   "published": "2026-11-19",
+   "checked": "secondary"
+  }
+ ],
+ "quiet": [
+  "Kling：検索に出たのはKling O1・2.6・3.0の発表時の記事と、4.0を伝えるThe Decoderの記事（前号で10月19日付と確認）などで、開いていません。直近48時間の新しい発表は確認できませんでした。",
+  "Google Veo / Gemini Omni：検索に出たのは5月の発表時の記事と、Google Workspace Updatesの記事（11月5日、7月の表示）などで、開いていません。直近48時間の新しい発表は確認できませんでした。",
+  "Runway / Seedance / MiniMax H3 / Wan / 料金：検索に出たのは、RunwayのAPI料金ドキュメント、料金をまとめたサイト（URLの日付が10月5日のRunway API値下げの項目など）、比較記事で、開いていません。直近48時間の料金・仕様の変更は確認できませんでした。",
+  "After Effects / Premiere Pro：検索に出たのは、Adobe公式ブログ（URLの日付が1月20日と9月8日）、Premiereの「What's new」ページ、各媒体の記事などで、開いておらず、12月の更新は確認できませんでした。",
+  "ComfyUI：公式ドキュメントの更新履歴を開きました。読めた先頭部分に日付の表示はなく、先頭はv0.41.1でした。11月28日号のv0.46.1・v0.46.2や、GitHubで確認したv0.46.0と食い違うため、最新版と直近の更新は判断できません。",
+  "チームラボ：公式の報道発表一覧（1ページ目）を開きました。11月28日以降の日付が書かれた項目は見当たりませんでした（項目ごとの掲載日の欄はありません）。",
+  "ネイキッド / ライゾマティクス / 一旗：検索に12月の新しい発表は出ませんでした。Moment Factory / d'strict：検索に出たのは過去のプロジェクト紹介が中心で、開いておらず、新しい発表は確認できませんでした。",
+  "立花幻想夜：検索に出たのは福厳寺の既存のクロスロードふくおかのページで、開いておらず、新しい情報は確認できませんでした。",
+  "九州・福岡 / 国内のイマーシブ展示：検索に出たのは昨年度の催し、特集ページ、過去の記事が中心で、新しい催しや直近の開幕は確認できませんでした。",
+  "松本城プロジェクションマッピング：松本市の報道資料は11月20日付で直近の新着ではないため、記事にせず、イベントに追加しました。",
+  "イベント一覧の日程：登録どおりならTokyo Immersive Film Festival 2026は12月6日まで、SIGGRAPH Asia 2026は12月4日で終了です（どちらも今回は開いていません）。終了日が14日以上前のイベントはなく、外したものはありません。"
+ ],
+ "limits": "検索12回、ページを開く回数6回の上限を使い切りました（取得は別のエージェント経由で、ページの抽出・要約を含みます）。TouchDesignerのリリースノート、ComfyUIの更新履歴、LightZoom Lumièreの記事は長く、原文を読めたのは先頭の約4万字までです（TouchDesignerの2025.33500の項は全体が読めています）。次のことは確認できていません：Kling・Veo / Gemini Omni・Runway・Seedance・MiniMax H3・Wanの公式の最新情報と料金、After Effects・Premiere Proの公式の更新履歴、ComfyUIの最新版、TouchDesigner 2025.33500の実機での動作や不具合、松本城の公式サイト、Fête des Lumièresの公式サイトと当日の実施状況、WOWの動き（今回は検索していません）、ネイキッド・ライゾマティクス・一旗・Moment Factory・d'strictの公式の発表一覧、立花幻想夜の最新情報、都庁の新作上映などの国内の催しの開催状況、X（Twitter）上の発表。画像：TouchDesignerのページのog:imageはサイト共通のアイコンとみられるため使っていません。松本城の画像は報道資料のページに書かれていたURLで、説明文はメインビジュアルですが、画像そのものは見ていません。"
+}
