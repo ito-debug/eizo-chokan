@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-05T22:53:56.000Z",
+ "lead": "リヨンのFête des Lumièresについて、Lyon Capitaleの現地記事でテロー広場など主な広場の作品名と制作者を確認しました。映像生成AIと制作ツールでは、直近48時間の新しい発表を確認できませんでした。イベントには大阪のイマーシブジャーニー（12月19日開業）とチームラボフォレスト 福岡の「Catching and Collecting Extinct Forest」の2件を追加し、11月22日に終了した2件を外しました。",
+ "items": [
+  {
+   "id": "20261206-01",
+   "cat": "spatial",
+   "top": false,
+   "hero": true,
+   "title": "リヨン光の祭典、主な広場の作品と制作者",
+   "summary": "Lyon Capitaleの現地記事によると、Fête des Lumières 2026は12月5日（土）〜8日（火）の開催で、27作品、アーティストの国籍は14です。テロー広場はÉtienne Guiolがリヨン国立管弦楽団と組んだ「Carnaval des animaux」、アントナン・ポンセ広場はstudio BKとÉtienne Guiolの「La lumière de la vitesse」（TGVのリヨン開通45周年にちなむ作品）、レピュブリック広場は1024 Architectureのハープを表す作品です。ほかにサトネー広場のPlaymode「Liquid Times」、ベルクール広場のKaleider「Twist and Shine」などが挙げられています。前号からの新しい点は、これらの広場の作品と制作者です。",
+   "memo": "記事に投影機材や上映方式の説明はなく、どれが映像投影の作品かはこの記事からは判断できません。現地の12月6日（日）の点灯は18:00〜22:00で、ほかの日より早いとLyon MagとLightZoom Lumièreに書かれています（前号までの確認で、市の公式ページに時間の記載はありません）。",
+   "source": "Lyon Capitale",
+   "url": "https://www.lyoncapitale.fr/actualite/fete-des-lumieres-a-lyon-decouvrez-en-direct-les-oeuvres-de-cette-edition-2026",
+   "published": "",
+   "checked": "secondary"
+  }
+ ],
+ "quiet": [
+  "Kling / Google Veo / Gemini Omni：検索に出たのはKling O1・2.6・3.0の発表時の記事、Gemini Omniの発表時の記事（Google日本語ブログ、Engadget、The Next Webなど）で、開いていません。直近48時間の新しい発表は確認できませんでした。",
+  "Runway / Seedance / MiniMax H3 / Wan / 料金：検索に出たのは、MiniMax H3の発表を伝えるSCMPの記事、Seedanceとの比較記事、料金の差分をまとめたページ（URLに2026W41）などで、開いていません。直近48時間の料金・仕様の変更は確認できませんでした。",
+  "After Effects / Premiere Pro：検索に出たのは、Adobe公式ブログ（URLの日付が1月20日と9月8日）、digitalproductionとNewsshooter（URLの日付が6月15日）、公式の「What's new」とリリースノートなどで、開いておらず、12月の更新は確認できませんでした。",
+  "ComfyUI：GitHubのリリース一覧を開きましたが、読めたのは11月23日取得の控えです。その時点の先頭はv0.46.0（「18 Nov」、年の表記なし）で、直近48時間の更新は判断できません。11月28日号のv0.46.1・v0.46.2との食い違いも解消できていません。",
+  "チームラボ：公式の報道発表一覧（12月5日取得の控え）の先頭10件を読みました。一番新しい公開日は11月21日で、12月の新規オープンの発表は見当たりませんでした。",
+  "Moment Factory：公式のニュース一覧（1ページ目）の最新は2026年9月22日付でした。d'strict：検索で新しい発表は確認できませんでした。",
+  "ネイキッド / ライゾマティクス / 一旗 / WOW：検索では12月の新しい発表を確認できませんでした。",
+  "東京国際プロジェクションマッピングアワード Vol.11：公募ガイドの掲載ページによると、応募は9月22日で締め切られています。上映と表彰の具体的な日付は同ページになく（「毎年11月開催」との記載のみ）、記事にもイベントにも加えていません。",
+  "国内のプロジェクションマッピング / 立花幻想夜：検索に出たのは松本城（登録済み）、鶴ヶ城、過年度の催し、福厳寺の既存の掲載ページなどで、新しい情報は確認できませんでした。",
+  "Tokyo Immersive Film Festival 2026：イベント一覧の登録では本日12月6日が最終日で、申込の受付も本日までです。今回はページを開いていません。",
+  "イベント一覧の日程：終了日（11月22日）から14日たった鶴ヶ城プロジェクションマッピングと石ノ森萬画館プロジェクションマッピングを外しました。"
+ ],
+ "limits": "検索12回、ページ取得6回の上限を使い切りました（取得は別のエージェント経由で、ページの抽出・要約を含みます）。Lyon Capitaleの記事は本文テキストだけが返り、見出し・公開日・更新日時・画像は読めていません。控えの取得日時も不明です。チームラボの報道発表一覧とTechno Edgeの記事は12月5日取得の控え、ComfyUIのリリース一覧は11月23日取得の控えです。次のことは確認できていません：Kling・Veo / Gemini Omni・Runway・Seedance・MiniMax H3・Wanの公式の最新情報と料金、TouchDesigner（今回は検索もしていません）、After Effects・Premiere Proの公式の更新履歴、ComfyUIの直近の更新、Fête des Lumièresの初日の実施状況と交通への影響、イマーシブジャーニー 大阪の公式サイト、チームラボフォレスト 福岡の個別の発表ページ、立花幻想夜の最新情報、都庁の新作上映・Arte Museum Nagoya・Ancestra Luminaの実際の開催状況、X（Twitter）上の発表。検索に出た一旗関連とみられるPR TIMES転載ページ（koubo.jp）や、チームラボ関連とみられる配信記事（北海道新聞など）は開いていません。画像：Lyon Capitaleは画像のURLが取れていません。Techno Edgeのog:imageは、記事の見出しに出演者名があり人物写真の可能性を除けないため使っていません。チームラボの一覧のog:imageはサイト共通の画像とみられるため使っていません。"
+}

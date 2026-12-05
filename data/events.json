@@ -137,36 +137,6 @@
    "updatedAt": "2026-11-14T02:20:00.000Z"
   },
   {
-   "id": "tsurugajo-pm-2026",
-   "title": "鶴ヶ城 プロジェクションマッピング 2026",
-   "kind": "上映",
-   "area": "japan",
-   "place": "福島県会津若松市・鶴ヶ城城址公園",
-   "start": "2026-11-20",
-   "end": "2026-11-22",
-   "summary": "17:30〜21:00。天守と石垣への投影に雲海の演出を重ねます。観覧無料、申込不要。",
-   "source": "PR TIMES（一旗）",
-   "url": "https://prtimes.jp/main/html/rd/p/000000517.000046440.html",
-   "checked": "primary",
-   "addedAt": "2026-11-14T02:20:00.000Z",
-   "updatedAt": "2026-11-14T02:20:00.000Z"
-  },
-  {
-   "id": "ishinomori-manga-art-pm-2026",
-   "title": "石ノ森萬画館プロジェクションマッピング「萬画ART」",
-   "kind": "上映",
-   "area": "japan",
-   "place": "宮城県石巻市・かわまちオープンパーク",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "summary": "18時、19時、20時の3回上映。1回は約6分です。",
-   "source": "石ノ森萬画館 公式",
-   "url": "https://www.mangattan.jp/manga/mangattan_info/30313/",
-   "checked": "primary",
-   "addedAt": "2026-11-14T02:20:00.000Z",
-   "updatedAt": "2026-11-14T02:20:00.000Z"
-  },
-  {
    "id": "nakayama-akiko-kochi-2026",
    "title": "ARTIST FOCUS #06 中山晃子 泡沫の形",
    "kind": "展示",
@@ -426,6 +396,36 @@
    "image": "https://prcdn.freetls.fastly.net/release_image/190616/10/190616-10-58a889f71b69f050151da721855c0bfe-2000x1124.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "addedAt": "2026-12-04T22:55:35.000Z",
    "updatedAt": "2026-12-04T22:55:35.000Z"
+  },
+  {
+   "id": "immersive-journey-osaka-2026",
+   "title": "イマーシブジャーニー 大阪「Horizon of Khufu」",
+   "kind": "展示",
+   "area": "japan",
+   "place": "大阪市北区梅田1-8-16 ヒルトンプラザ イースト8階",
+   "start": "2026-12-19",
+   "end": "",
+   "summary": "Techno Edgeの記事（2026年11月20日付）によると、関西初の店舗となる大型ロケーションVR施設が12月19日（土）に開業します。常設の上映はフランスのExcurioが制作した「Horizon of Khufu」で、VRヘッドセットを着けて床の上を歩く体験です。体験は約45分（着脱と説明に別途約15分）、1グループは最大4人、営業は10:00〜20:00（最終入場19:00）、対象は8歳以上です。1人あたりの税込料金は、一般（3人まで）が平日4,000円・土休日5,000円、グループ（4人以上）が平日3,800円・土休日4,500円で、11月20日発売とされています。運営はCinemaLeapです。終了日の記載はなく（end は空）、公式サイトでの確認が必要です。",
+   "url": "https://www.techno-edge.net/article/2026/11/20/5783.html",
+   "source": "Techno Edge",
+   "checked": "secondary",
+   "addedAt": "2026-12-05T22:53:56.000Z",
+   "updatedAt": "2026-12-05T22:53:56.000Z"
+  },
+  {
+   "id": "teamlab-forest-fukuoka-extinct-forest",
+   "title": "チームラボフォレスト 福岡「Catching and Collecting Extinct Forest」",
+   "kind": "展示",
+   "area": "kyushu",
+   "place": "福岡・チームラボフォレスト 福岡",
+   "start": "2026-11-21",
+   "end": "",
+   "summary": "チームラボ公式の報道発表一覧に、teamLab Forest Fukuokaの「Catching and Collecting Extinct Forest」を2026年11月21日（土）に公開するという項目があります。一覧の記載だけを確認していて、個別の発表ページは開いていません。内容、日本語の名称、料金、営業時間、終了日は未確認です（end は空）。",
+   "url": "https://www.teamlab.art/jp/press",
+   "source": "チームラボ 公式（報道発表一覧）",
+   "checked": "primary",
+   "addedAt": "2026-12-05T22:53:56.000Z",
+   "updatedAt": "2026-12-05T22:53:56.000Z"
   }
  ]
 }
