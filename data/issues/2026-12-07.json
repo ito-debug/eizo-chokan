@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-06T22:55:04.000Z",
+ "lead": "Kling Image 4.0について、IT Brief（12月3日付）がKlingのクリエイティブプラットフォームでの公開として伝えました（11月22日号の続報）。ネイティブ2K〜8K対応とされますが、料金とAPIは記事になく、公式での確認が必要です。リヨンのFête des Lumières（12月8日・現地時間まで）は、Sud Radioの記事で気候変動やAIを扱う作品を確認しました。",
+ "items": [
+  {
+   "id": "20261207-01",
+   "cat": "genai",
+   "top": false,
+   "hero": true,
+   "title": "Kling Image 4.0、8K対応モデルの公開を報道（続報）",
+   "summary": "11月22日号で扱ったKling Image 4.0について、IT Brief（12月3日付）が、Klingのクリエイティブプラットフォームでの公開として伝えました。2K・4K・8Kのネイティブ生成、1回の指示から最大10枚の関連画像、最大15,000トークンのプロンプト、参照画像との併用が書かれています。Artificial Analysisの画像ランキングで6位という記載はKlingの説明として紹介されたもので、第三者の確認ではありません。料金、API、提供地域、正式な提供日は記事に載っていません。",
+   "memo": "11月22日号（11月17日付の配信リリース）からの新しい点は、公開の報道、プロンプト長、参照画像との併用、ランキングの記載です。動画ではなく静止画のモデルで、二つの日付の関係と提供条件は公式での確認が必要です。",
+   "source": "IT Brief Australia",
+   "url": "https://itbrief.com.au/story/kling-launches-image-4-0-with-native-8k-generation",
+   "published": "2026-12-03",
+   "checked": "secondary",
+   "image": "https://itbrief.com.au/uploads/story/2026/12/02/compatible_modern-digital-illustration-creative-studio-desk-landscape-panels-story-327365.jpg"
+  },
+  {
+   "id": "20261207-02",
+   "cat": "spatial",
+   "top": false,
+   "hero": false,
+   "title": "リヨン光の祭典、気候変動とAIを扱う作品が並ぶ",
+   "summary": "Sud Radio（12月4日付）によると、Fête des Lumières 2026の27作品には、気候変動やAIを扱うものが含まれます。Philipp Frankの「Echoes of Ice」は氷河が溶けて消える様子を表す大型彫刻、Louis-Paul Caronの「Pacific Palisades」は2025年1月のロサンゼルスの大火災を動くフレスコ画のように見せる作品です。ENESSの「Whispering Mountains」はテット・ドール公園に空気膨張式の彫刻6基を置き、動きセンサーとAIを使って来場者に反応し、AI生成の音声メッセージを流すとされています。12月6日号からの新しい点は、これらの作品の内容です。",
+   "memo": "「Echoes of Ice」は、12月5日号で引いたLightZoom Lumièreでは映像投影を使う作品でグロレ地区、Sud Radioでは大型彫刻でPresqu'îleとあり、情報源どうしで食い違っています。会期は12月8日（火、現地時間）までです。",
+   "source": "Sud Radio",
+   "url": "https://www.sudradio.fr/societe/perils-climatiques-ia-et-pac-man-a-la-fete-des-lumieres-a-lyon",
+   "published": "2026-12-04",
+   "checked": "secondary"
+  }
+ ],
+ "quiet": [
+  "Google Veo / Gemini Omni：検索に出たのは、5月の発表時の記事（9to5Google、Engadgetなど）、Gemini Omni 1.1・1.2 Flashを扱った記事（TechRepublic、helentech.jp、日付は未確認）、Google Workspace Updatesの記事（見出しは11月5日）などで、開いていません。直近48時間の新しい発表は確認できませんでした。",
+  "Kling（動画）：検索に出たのは、Kling O1・2.6・3.0・4.0の発表時の記事で、開いていません。動画モデルの新しい発表は確認できませんでした。画像モデルのKling Image 4.0は本号に載せています。",
+  "Runway / Seedance / MiniMax H3 / Wan：「Runway Teases Seedance 2.5 Video Model Launch」（Digg）は取得に失敗し、日付と内容を確認できていません（RunwayでのSeedance 2.5の提供状況は未確認）。開いたAtlas Cloudの比較記事は8月31日付で、直近の動きではありません。同社の価格表（MiniMax H3は720p/768pで1秒$0.08、1080p/2Kで$0.13、8月31日時点）が載っていますが、MiniMax公式の価格ではありません。同じURLの検索結果の見出しは「MiniMax H3 Developer 提供開始 — 60%オフ、1秒あたりわずか$0.02から」でしたが、開いたページの題は別で、H3の割引の記載もなく、食い違っています。",
+  "料金・クレジットの変更：検索に出たのは、Kling AIの料金解説（eesel.ai）、ComfyUIのパートナーノードの料金ページ、動画生成AIの料金比較ページなどで、開いていません。直近48時間の変更は確認できませんでした。",
+  "After Effects / Premiere Pro：Adobeの公式ページを開きました。After Effectsのリリースノートの最終更新日は11月10日、PremiereのWhat's newは11月9日です（どちらもページのメタ情報）。読めた範囲にリリースの一覧と日付がなく、12月の更新は確認できていません。After Effectsのページの要約部分に「2026年11月のリリース（27.0）」とありますが、原文では確認できていません。",
+  "ComfyUI / TouchDesigner：検索に、ComfyUIの公式ドキュメント（whats-new、changelog）、GitHubのリリース一覧、DerivativeのRelease Notesが出ましたが、今回は開いていません。TouchDesignerは12月5日号の2025.33500（12月2日付）より新しい公式ビルドを確認していません。ComfyUIの直近の更新も確認できていません。",
+  "チームラボ / WOW / ライゾマティクス / 一旗 / ネイキッド：検索に出たのはWOWの作品ページ、チームラボのコンセプトページ、過去のプレスリリース（シンガポールの1月17日公開の作品など）で、新しい発表は確認できませんでした。ネイキッドは検索結果に出ませんでした。Moment Factory / d'strictは今回は検索していません。",
+  "国内のプロジェクションマッピング：検索に、大阪市中央公会堂と松本城（どちらも登録済み）、鶴ヶ城（終了済み）、東京都の2026年2月の報道発表（都庁）、過年度の松本城の記事が出ました。新しい催しは確認できませんでした。",
+  "福岡・九州 / 立花幻想夜：立花幻想夜は、登録済みのクロスロードふくおかのページだけが出ました。福岡の検索に出たのは、2025年開催のFukuoka Lights Festivalや友泉亭公園の催しなど過年度のページが中心で、新しい催しは確認できませんでした。柳川の立花邸 御花「奇怪夜行 2026『万福』のCRAFCULT展」（クロスロードふくおか）のページも出ましたが、開いておらず、会期と内容は未確認のため追加していません。",
+  "イマーシブ展示 / ライトフェスティバル（東京）：検索に出たのは、ARTE TOKYOの記事、東京都の報道発表、チームラボ 浜離宮（登録済み）などで、新しい催しは確認できませんでした。",
+  "イベント一覧の日程：終了日が14日以上前のイベントはなく、外したものはありません。登録どおりなら、XR Kaigi 2026（12月2日）、SIGGRAPH Asia 2026（12月4日）、Tokyo Immersive Film Festival 2026（12月6日）は終了済みです。Fête des Lumièresは、Sud Radioの記事にも4夜（土曜〜火曜）とあり、12月8日（現地時間）までです。"
+ ],
+ "limits": "検索12回、ページ取得6回の上限を使い切りました（取得は別のエージェント経由で、ページの抽出・要約を含みます）。6回のうち読めたのは5回で、Digg（Runway Seedance 2.5の予告記事）は取得に失敗しました。Adobeの2ページ（After Effectsのリリースノート、PremiereのWhat's new）は、先頭約4万字が原文でその先は要約のため、リリース一覧を確認できていません。Sud RadioとIT Briefの記事は保存済みのコピーで、取得日時は12月5日〜6日です。IT Briefのページは、canonical が cmotech.news を指しています。次のことは確認できていません：Kling Image 4.0のKling公式での掲載・提供状況と料金・API、11月17日付の配信リリースと12月3日付の記事の関係、Kling（動画）・Veo / Gemini Omni・Runway・Seedance・MiniMax H3・Wanの公式の最新情報、After Effects・Premiere Proの最新の公式リリースの内容と日付、ComfyUI・TouchDesignerの直近の更新（今回は開いていません）、Moment Factory・d'strictの新しい動き（今回は検索していません）、Fête des Lumièresの当日の実施状況、柳川「奇怪夜行 2026」の会期と内容、X（Twitter）上の発表。画像：hero記事のog:imageは、IT Briefのページに書かれていたURLです（altは「創作スタジオの机」のデジタルイラスト）。画像そのものは見ておらず、Kling公式の画像ではありません。Sud Radioのog:imageは、topでもheroでもないため使っていません。"
+}
