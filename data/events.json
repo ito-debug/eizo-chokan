@@ -249,12 +249,12 @@
    "place": "福岡県久留米市・西鉄久留米駅東口広場、明治通り",
    "start": "2026-12-12",
    "end": "2027-02-14",
-   "summary": "約40万球と書かれています。クロスロードふくおかの特集ページの記載で、点灯時間と料金はそのページに載っておらず、個別ページは開いていません。公式での確認が必要です。",
-   "source": "クロスロードふくおか",
-   "url": "https://www.crossroadfukuoka.jp/event/10604",
+   "summary": "ウォーカープラスのまとめ記事（12月10日付）によると、点灯は17:00〜24:00、入場無料です。明治通り沿いの約100本の木などを約40万球で彩ります。公式での確認が必要です。",
+   "source": "ウォーカープラス",
+   "url": "https://www.walkerplus.com/article/1464718/",
    "checked": "secondary",
    "addedAt": "2026-11-23T22:59:27.000Z",
-   "updatedAt": "2026-11-23T22:59:27.000Z"
+   "updatedAt": "2026-12-12T22:57:59.000Z"
   },
   {
    "id": "richter-brucke-yame-2026",
@@ -472,6 +472,52 @@
    "image": "https://sp.jorudan.co.jp/illumi/images/news/640/jrd_261204_6_1.jpg",
    "addedAt": "2026-12-11T22:52:39.000Z",
    "updatedAt": "2026-12-11T22:52:39.000Z"
+  },
+  {
+   "id": "kioicho-fuyuakari-2026",
+   "title": "紀尾井町 冬灯り（弁慶濠プロジェクションマッピング）",
+   "kind": "上映",
+   "area": "kanto",
+   "place": "東京都港区元赤坂・弁慶濠",
+   "start": "2026-12-14",
+   "end": "2026-12-27",
+   "summary": "弁慶濠の石垣へのプロジェクションマッピングで、演出・制作はネイキッドです。18:00〜21:00、無料。リリースの転載ページで確認しており、公式での確認が必要です。",
+   "url": "https://bestcalendar.jp/press/170086",
+   "source": "ベストカレンダー（PR TIMES転載）",
+   "checked": "secondary",
+   "image": "https://cdn.bestcalendar.jp/press-release-images/170086/1-large.webp",
+   "addedAt": "2026-12-12T22:57:59.000Z",
+   "updatedAt": "2026-12-12T22:57:59.000Z"
+  },
+  {
+   "id": "uminaka-candle-night-2026",
+   "title": "うみなかキャンドルナイト2026",
+   "kind": "イルミネーション",
+   "area": "kyushu",
+   "place": "福岡市東区・海の中道海浜公園",
+   "start": "2026-12-12",
+   "end": "2026-12-25",
+   "summary": "開催日は12月12・13・19・20・24・25日だけです。17:30〜20:45。約1万本のキャンドルアートと約100mのカナルのライトアップがあります。料金は記事に載っておらず、公式での確認が必要です。",
+   "url": "https://www.walkerplus.com/article/1464718/",
+   "source": "ウォーカープラス",
+   "checked": "secondary",
+   "addedAt": "2026-12-12T22:57:59.000Z",
+   "updatedAt": "2026-12-12T22:57:59.000Z"
+  },
+  {
+   "id": "kirie-hikari-ten-fukuoka-2026",
+   "title": "旅する光の切り絵展～くうそうって、まほうだよ～（福岡）",
+   "kind": "展示",
+   "area": "kyushu",
+   "place": "福岡市博多区・JR博多シティ",
+   "start": "2026-11-28",
+   "end": "2027-01-11",
+   "summary": "酒井敦美さんの切り絵に光と映像を加えた展示で、映像作品と没入型の部屋があります。10:00〜18:00（最終入場17:30）。料金は記事に載っておらず、公式での確認が必要です。",
+   "url": "https://www.walkerplus.com/article/1464718/",
+   "source": "ウォーカープラス",
+   "checked": "secondary",
+   "addedAt": "2026-12-12T22:57:59.000Z",
+   "updatedAt": "2026-12-12T22:57:59.000Z"
   }
  ]
 }
