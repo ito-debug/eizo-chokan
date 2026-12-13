@@ -7,7 +7,9 @@
    "Seedance",
    "MiniMax H3",
    "Wan",
-   "料金・クレジットの変更"
+   "料金・クレジットの変更",
+   "OpenAI GPT / Astra",
+   "大手AIの新しい基盤モデル（映像・3D制作に効くもの）"
   ],
   "spatial": [
    "プロジェクションマッピング 新作",
@@ -20,7 +22,9 @@
    "After Effects",
    "Premiere Pro",
    "TouchDesigner",
-   "ComfyUI"
+   "ComfyUI",
+   "Blender",
+   "AIエージェントと制作ツールの連携（Blender / After Effects など）"
   ],
   "studio": [
    "チームラボ",
@@ -42,6 +46,6 @@
   "japan",
   "overseas"
  ],
- "memo": "",
- "updatedAt": "2026-11-14T02:20:00.000Z"
+ "memo": "大手AI（OpenAI、Google、Anthropic など）の新しい大型モデルは、動画生成モデルでなくても、映像・3D制作に影響するものは必ず載せる。毎朝、検索の最初の1回は分野やキーワードを絞らず、直近48時間の大きなAI発表を調べる。Xで話題のものは、検索に出た見出しで気づいたら公式発表を確認して載せる。",
+ "updatedAt": "2026-12-13T05:11:57.000Z"
 }
