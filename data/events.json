@@ -518,6 +518,23 @@
    "checked": "secondary",
    "addedAt": "2026-12-13T22:58:44.000Z",
    "updatedAt": "2026-12-13T22:58:44.000Z"
+  },
+  {
+   "id": "tokyo-new-years-eve-2026-27",
+   "title": "TOKYO NEW YEAR'S EVE '26/27（お台場カウントダウン）",
+   "kind": "ライトフェスティバル",
+   "area": "kanto",
+   "place": "東京都港区・お台場海浜公園",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "deadline": "2026-12-10",
+   "summary": "大みそかの年越しイベントで、花火、ドローン、噴水などの演出があります。カウントダウンは22:15開場で、24:10に終わります。17:30開場のプレイベントにはプロジェクションマッピングもあります。どちらも無料の事前応募制で、応募は12月10日で締め切られています。12月24〜26日の17:00〜22:00には、応募不要の「TOKYO BEACH REFLECTIONS」があります。公式サイトは開いておらず、当日の入場方法は公式で確認してください。",
+   "url": "https://www.timeout.jp/tokyo/ja/news/odaiba-count-down-2026-2027-113026",
+   "source": "Time Out Tokyo",
+   "checked": "secondary",
+   "image": "https://media.timeout.com/images/106470209/image.jpg",
+   "addedAt": "2026-12-16T22:58:30.000Z",
+   "updatedAt": "2026-12-16T22:58:30.000Z"
   }
  ]
 }

@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-16T22:58:30.000Z",
+ "lead": "Kling AIが12月14日にKling 4.5 Previewを発表し、1回の生成が最大45秒になりました（配信リリースで確認、公式サイトは未確認）。Googleの音楽モデルLyria 4は、曲の一部や楽器トラックだけを直せると伝えられています（公式は未確認）。催しは、登録情報では明日18日に広島城の投影が始まります。",
+ "items": [
+  {
+   "id": "20261217-01",
+   "cat": "genai",
+   "top": true,
+   "hero": true,
+   "title": "Kling 4.5 Preview、1回で最大45秒を生成",
+   "summary": "Kling AIは12月14日の配信リリースで、Kling 4.5 Previewを発表しました。テキストと画像からの生成で、長さは3〜45秒です。480pの安いドラフトで試してから、選んだカットを1080pで仕上げる「Draft Mode」が加わりました。有料会員はWebサイトとMCPで、企業と開発者はAPIで使えます。料金とクレジットはリリースに書かれていません。",
+   "memo": "長いカットの構成をドラフトで詰めてから本番生成に回せます。台詞は日本語（関西弁を含む）にも対応するとされます。案件に使う前に、消費クレジットと対象プランを公式で確認してください。",
+   "source": "Kling AI 配信リリース（Alvinology 掲載）",
+   "url": "https://alvinology.com/media-outreach/2026/12/14/508146/kling-ai-launches-kling-4-5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators/",
+   "published": "2026-12-14",
+   "checked": "secondary",
+   "tag": "",
+   "image": "https://images.media-outreach.com/release.php/Thumb/1600x847/852847/852847-The-image-for-the-press-r.png"
+  },
+  {
+   "id": "20261217-02",
+   "cat": "genai",
+   "top": true,
+   "hero": false,
+   "title": "Google、音楽モデルLyria 4。部分的な直しに対応",
+   "summary": "The Neuronの12月16日分のまとめによると、GoogleがLyria 4を出しました。自分の録音をもとに音楽を作れて、曲の一部の区間や個々の楽器トラックを、ほかを残したまま直せます。Flow Music、AI Studio、Gemini API、Geminiアプリで使えるとされます。料金は書かれていません。",
+   "memo": "映像の尺や展開に合わせた部分修正に使える可能性があります。12月15日号のLive Music API終了の代わりになるかは分かりません。商用利用の条件は公式で確認してください。",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+   "published": "2026-12-16",
+   "checked": "secondary",
+   "tag": ""
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：映像・画像・3Dの新しい基盤モデルは確認できませんでした。The Neuronには、Gemini for Macのパソコン操作機能（日本を含む国で英語から提供）や、判定用モデルのGemini Decision 2もありましたが、映像制作向けではないため記事にしていません。",
+  "Gemini 4：The Neuronに科学研究での活用事例の紹介がありました。新しい公開ではないため記事にしていません。",
+  "Google Veo / Runway / Seedance：検索では直近の新しい発表を確認できませんでした。MiniMax H3、Wan、料金・クレジットの変更は、個別には検索していません。",
+  "After Effects / Premiere Pro / TouchDesigner / Blender：検索では12月の新しい更新を確認できませんでした。",
+  "ComfyUI：公式の更新履歴は古い控えしか取得できず、12月12日号で確認したv0.48.2より後は分かりません。",
+  "チームラボ / ネイキッド / WOW / 一旗 / ライゾマティクス：検索では直近の新しい発表を確認できませんでした。Moment Factoryとd'strictは個別には検索していません。",
+  "空間演出：直近48時間の新作を伝える記事は確認できませんでした。",
+  "銀座の「動き出す浮世絵ミュージアム GINZA」（2027年春に常設で開業予定）：公募ガイドの記事は5月12日付で新しい話ではありません。開業日も未定のため、記事にもイベントにも入れていません。",
+  "立花幻想夜 / 福厳寺：検索に出たのは登録済みのクロスロードふくおかのページで、開いておらず、新しい情報は確認していません。",
+  "イベント一覧：お台場の年越しイベント「TOKYO NEW YEAR'S EVE '26/27」を追加しました（事前応募は12月10日で締切）。外したものはありません。"
+ ],
+ "limits": "検索は上限の12回、ページ取得は上限の6回を使いました（取得は別のエージェント経由です）。Lyria 4のGoogle公式ページは取得の許可が下りず読めなかったため、The Neuronのまとめだけで書いています。Kling 4.5 Previewは配信リリースの転載で確認し、Klingの公式サイトは開いていません。発表から48時間を少し超えていますが、未掲載のため載せました。ComfyUIの更新履歴は10月28日の控えでした。年越しイベントはTime Outの記事で確認し、記事の公開日は分からず、公式サイトは開いていません。After Effects、Premiere Pro、TouchDesigner、Blender、各スタジオの公式の新着、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。画像：Klingの記事と年越しイベントのものは、ページに指定されていたURLを使っていて、画像そのものは見ていません。Lyria 4には付けていません。"
+}
