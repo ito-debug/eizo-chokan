@@ -137,21 +137,6 @@
    "updatedAt": "2026-11-14T02:20:00.000Z"
   },
   {
-   "id": "siggraph-asia-2026",
-   "title": "SIGGRAPH Asia 2026",
-   "kind": "カンファレンス",
-   "area": "overseas",
-   "place": "マレーシア・クアラルンプール KLCC",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "summary": "CGとインタラクティブ技術の国際会議。会議は12月1〜4日、展示は2〜4日。マレーシアでは初開催です。",
-   "source": "SIGGRAPH Asia 公式",
-   "url": "https://asia.siggraph.org/2026/",
-   "checked": "primary",
-   "addedAt": "2026-11-14T02:20:00.000Z",
-   "updatedAt": "2026-11-14T02:20:00.000Z"
-  },
-  {
    "id": "amsterdam-light-festival-15",
    "title": "Amsterdam Light Festival 第15回",
    "kind": "ライトフェスティバル",
@@ -535,6 +520,23 @@
    "image": "https://media.timeout.com/images/106470209/image.jpg",
    "addedAt": "2026-12-16T22:58:30.000Z",
    "updatedAt": "2026-12-16T22:58:30.000Z"
+  },
+  {
+   "id": "lux-helsinki-2026-27",
+   "title": "Lux Helsinki 2026–2027（ヘルシンキの光の祭典）",
+   "kind": "ライトフェスティバル",
+   "area": "overseas",
+   "place": "フィンランド・ヘルシンキ中心部（ヘルシンキ大聖堂、中央駅、カイサニエミ公園、マーケット広場ほか）",
+   "start": "2026-12-30",
+   "end": "2027-01-06",
+   "deadline": "",
+   "summary": "入場無料で、毎日17〜22時に作品を見られます。設置作品は14件。ヘルシンキ大聖堂のファサードと鐘楼には、フランスのデュオINOOKの《Grand Mix Helsinki》を投影します。1月4〜5日は一部の中心部の設置が朝7〜9時にも点灯します（ヘルシンキ市の発表）。",
+   "url": "https://www.hel.fi/en/news/lux-helsinki-brings-famous-finnish-paintings-to-life-on-senate-square-ahead-of-new-year",
+   "source": "ヘルシンキ市",
+   "checked": "primary",
+   "image": "https://stplattaprod.blob.core.windows.net/etusivu64e62prod/styles/1_9_1200w_630h/azure/inookocogrand_mix_helsinki_c_inook.jpg.webp?h=c44fcfa1&itok=1dTFdUdo",
+   "addedAt": "2026-12-17T22:53:15.000Z",
+   "updatedAt": "2026-12-17T22:53:15.000Z"
   }
  ]
 }

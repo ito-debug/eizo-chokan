@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-17T22:53:15.000Z",
+ "lead": "ヘルシンキ市の発表によると、ライトフェスティバル「Lux Helsinki 2026–2027」が12月30日から1月6日まで開かれます（入場無料、毎日17〜22時、市の公式ページで確認）。映像生成AIや制作ツールでは、直近48時間の大きな新発表を今回の調査では確認できませんでした。催しは、広島城の投影が今日18日に始まり、イマーシブジャーニー大阪が明日19日に始まります（いずれも登録情報）。",
+ "items": [
+  {
+   "id": "20261218-01",
+   "cat": "spatial",
+   "top": true,
+   "hero": true,
+   "title": "Lux Helsinki 2026–27、12月30日から8日間",
+   "summary": "ヘルシンキ市によると、Lux Helsinki 2026–2027は12月30日から1月6日までの8日間で、毎日17〜22時、入場無料です。設置作品は全部で14件で、ヘルシンキ大聖堂のファサードと鐘楼には、フランスのデュオINOOKの《Grand Mix Helsinki》を投影します。フィンランド国立美術館の所蔵する肖像画が、おなじみのヒット曲に合わせて歌う作品です。中央駅、カイサニエミ公園、元老院広場の周辺、マーケット広場などにも作品が並びます。",
+   "memo": "年末年始に欧州へ行く場合の視察候補です。屋外の設置は17〜22時のため、夜の時間帯で動線を組む必要があります。",
+   "source": "ヘルシンキ市",
+   "url": "https://www.hel.fi/en/news/lux-helsinki-brings-famous-finnish-paintings-to-life-on-senate-square-ahead-of-new-year",
+   "published": "2026-12-08",
+   "checked": "primary",
+   "tag": "",
+   "image": "https://stplattaprod.blob.core.windows.net/etusivu64e62prod/styles/1_9_1200w_630h/azure/inookocogrand_mix_helsinki_c_inook.jpg.webp?h=c44fcfa1&itok=1dTFdUdo"
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：映像・画像・3Dの新しい基盤モデルは確認できませんでした。thursdai.newsの12月の一覧は最新が12月10日（12月17日取得の控え）、writingmateの週次まとめも12月8〜15日の内容で、12月16〜18日の項目はありませんでした。",
+  "直近より前の発表：FLUX 3.1 Video（12月9日、最大8件の参照、音声つきで最大4K、APIのみとされています）、Midjourney V9（12月9日）、HappyWan（12月7日、45秒のマルチショット）が一覧に載っていますが、48時間より前で、見出しのみの確認のため記事にしていません。",
+  "GPT-6.3 Astra：12月13日号で掲載済みです。新しい事実は確認していません。",
+  "Kling / Google Veo / Runway / Seedance：検索で出たのは過去の版の記事と解説ページが中心で、直近の新しい発表は確認できませんでした。Seedance 2.5は7月31日の発表記事で、新しい話ではありません。MiniMax H3、Wan、料金・クレジットの変更は、個別には検索していません。",
+  "After Effects / Premiere Pro / TouchDesigner / ComfyUI / Blender：検索では12月の新しい更新を確認できませんでした。",
+  "チームラボ：検索では12月の新しい発表を確認できませんでした（公式の報道発表一覧は今回は開いていません）。ネイキッド / WOW / 一旗 / ライゾマティクス / Moment Factory / d'strictは、今回は個別に検索していません。",
+  "Tokyo Lights 2026：SVC Onlineの記事は6月3日付で、新しい話ではありません。",
+  "国内の投影：検索で出たのは、すでに登録済みの大阪市中央公会堂、松本城、弁慶濠の催しでした。新しく追加できるものは確認できませんでした。",
+  "立花幻想夜 / 福厳寺：検索に新しい情報は出ませんでした。",
+  "イベント一覧：Lux Helsinki 2026–2027を追加し、終了日が14日前になったSIGGRAPH Asia 2026（12月4日終了）を外しました。"
+ ],
+ "limits": "検索は上限の12回、ページ取得は6回のうち4回を使いました（取得は別のエージェント経由です）。thursdai.newsの一覧は12月17日4:35（UTC）、writingmateのまとめは同日13:58（UTC）取得の控えで、12月16〜18日の発表は含まれていない可能性があります。Lux Helsinkiは市の公式ページで確認し、フェスティバルの公式サイト（luxhelsinki.fi）は開いていません。画像：Lux Helsinkiの記事のものは、ページに指定されていた画像で、ページの注記ではリヨンの美術館のファサードに投影した《Grand Mix》の写真です（ヘルシンキの現地ではありません）。映像生成AI各社、After Effects、Premiere Pro、TouchDesigner、ComfyUI、Blenderの公式の最新情報、各スタジオの公式の新着、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。"
+}
