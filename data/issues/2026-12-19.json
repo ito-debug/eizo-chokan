@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-18T22:53:13.000Z",
+ "lead": "ByteDanceが12月16日、上海のFORCEカンファレンスで動画生成モデルSeedance 2.6を発表しました（TestingCatalogの報道で確認、公式は未確認）。Flagship版はネイティブ4Kに対応しますが、APIの公開時期と料金は未公表です。CapCutは先行提供を予告していますが、日付は示していません。催しは、福岡タワーの新年イルミネーションを一覧に加えました（1月1〜11日、観覧無料）。",
+ "items": [
+  {
+   "id": "20261219-01",
+   "cat": "genai",
+   "top": true,
+   "hero": true,
+   "title": "Seedance 2.6 発表、Flagship版はネイティブ4K",
+   "summary": "TestingCatalogによると、ByteDanceとVolcano Engineは12月16日、上海のFORCEカンファレンスでSeedance 2.6を発表しました。FlagshipとFlashの2版があり、Flagshipは720p・1080p・ネイティブ4K、Flashは720pと1080pで、クイックドラフト向けとされます。APIは「近日公開」とされ、価格と利用上限は出ていません。CapCutも同日、Seedance 2.6をCapCutで最初に提供すると投稿しましたが、提供日は示していません。CapCutの投稿では、動きの大きいシーン、スタイルをまたぐキャラクターの一貫性、カメラ制御の精度、マルチモーダル参照が挙げられています。",
+   "memo": "本番で使えるのはAPIとCapCutでの提供が始まってからで、料金も未定です。Flashでドラフトを作り、Flagshipで仕上げる流れになるかは、公式の仕様を待って確かめてください。",
+   "source": "TestingCatalog",
+   "url": "https://testingcatalog.com/capcut-says-bytedances-seedance-2-6-is-coming-soon",
+   "published": "2026-12-16",
+   "checked": "secondary",
+   "tag": "",
+   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/capcut.jpg"
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：映像・画像・3Dの新しい基盤モデルは、Seedance 2.6のほかには確認できませんでした。AI Weeklyの12月16〜18日版で見た範囲です（一部は見出しのみ）。",
+  "Google：Gemini Live Duplex 1（12月17日、音声モデル）、Lyria 4（12月15日、音楽。12月17日号で掲載済み）、Gemini Titanium Cyber（サイバーセキュリティ向けとされる、見出しのみ）がありましたが、映像・3D制作には直接かかわらないため記事にしていません。",
+  "OpenAI：GPT-6.3 Astra（12月13日号で掲載済み）の拡散クリップを検証するThe Vergeの記事（12月18日）と、MacをAI音声で操作するSkydive（12月15日公開）がありました。映像生成ではなく、新しい制作向けの事実は確認していません。GPT-6 Cyberは見出しのみです。",
+  "Mistral：NemoChonks NanoとFlashをオープンウェイトで公開（12月18日、画像入力に対応とされます）。映像・3D制作向けではないため記事にしていません。",
+  "Kling / Google Veo / Runway / MiniMax H3 / Wan：検索で直近の新しい発表は確認できませんでした。Kling 4.5 Previewは12月17日号で掲載済みです。",
+  "After Effects / Premiere Pro / TouchDesigner / ComfyUI / Blender：検索では12月の新しい更新を確認できませんでした。",
+  "チームラボ / ネイキッド / WOW / 一旗 / ライゾマティクス / Moment Factory / d'strict：検索では直近の新しい発表を確認できませんでした。検索に出た鶴ヶ城のプロジェクションマッピング（一旗プロデュース）は11月20〜22日の催しで、すでに終了しています。",
+  "国内の投影：検索に出たのは、登録済みの大阪市中央公会堂と松本城の催しでした。新しく追加できるものは確認できませんでした。",
+  "立花幻想夜 / 福厳寺：検索に出たのは登録済みのクロスロードふくおかのページで、新しい情報は確認していません。",
+  "イベント一覧：福岡タワー新年イルミネーションを追加しました（プロジェクションマッピングなどの映像演出は、ページに記載がありません）。外したものはありません。"
+ ],
+ "limits": "検索は上限の12回、ページ取得は6回のうち5回を使いました（取得は別のエージェント経由です）。Seedance 2.6はTestingCatalogの記事だけで確認しており、ByteDance、Volcano Engine、CapCutの公式の発表とCapCutのX投稿は開いていません。記事は、CapCutの投稿の文言を伝えています。AI Weeklyの12月16〜18日版は保存済みの控えで、見出し中心の確認です。Gemini Titanium CyberとGPT-6 Cyberは、見出しのみで本文は読んでいません。福岡タワーはクロスロードふくおかのページで確認し、福岡タワーの公式サイトは開いていません。映像生成AI各社、After Effects、Premiere Pro、TouchDesigner、ComfyUI、Blenderの公式の最新情報、各スタジオの公式の新着、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。画像：Seedanceの記事と福岡タワーのものは、ページに指定されていたURLを使っていて、画像そのものは見ていません。"
+}

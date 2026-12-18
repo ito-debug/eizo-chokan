@@ -537,6 +537,23 @@
    "image": "https://stplattaprod.blob.core.windows.net/etusivu64e62prod/styles/1_9_1200w_630h/azure/inookocogrand_mix_helsinki_c_inook.jpg.webp?h=c44fcfa1&itok=1dTFdUdo",
    "addedAt": "2026-12-17T22:53:15.000Z",
    "updatedAt": "2026-12-17T22:53:15.000Z"
+  },
+  {
+   "id": "fukuoka-tower-new-year-2027",
+   "title": "福岡タワー 新年イルミネーション",
+   "kind": "イルミネーション",
+   "area": "kyushu",
+   "place": "福岡タワー（福岡市早良区百道浜）",
+   "start": "2027-01-01",
+   "end": "2027-01-11",
+   "deadline": "",
+   "summary": "新年を祝う花火・初日の出・日の丸をイメージした3種類のイルミネーションです。点灯は17:00〜23:00で、1月1日は0:00〜0:30も点灯します。観覧は無料です。館内には12月26日から1月11日まで、お正月限定のフォトスポットがあります。クロスロードふくおかのページには、プロジェクションマッピングなどの映像演出の記載はありません。福岡タワーの公式サイトは開いておらず、公式での確認が必要です。",
+   "source": "クロスロードふくおか（福岡県観光連盟）",
+   "url": "https://www.crossroadfukuoka.jp/event/17459",
+   "checked": "secondary",
+   "image": "https://www.crossroadfukuoka.jp/storage/tourism_attractions/17459/responsive_images/WFnliedpF6s9JS8frBMT08ktjF9PGFOt9TXYTH8Q__660_440.png",
+   "addedAt": "2026-12-18T22:53:13.000Z",
+   "updatedAt": "2026-12-18T22:53:13.000Z"
   }
  ]
 }
