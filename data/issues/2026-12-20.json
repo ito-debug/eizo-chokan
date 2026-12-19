@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-19T22:53:00.000Z",
+ "lead": "Metaが12月16日に動画生成モデルMuse Video 2と画像のMuse Image 2を発表しました。1本最大30秒で、参照画像・動画によるキャラクターの一貫性、クリップの延長、複数回の編集に対応するとされます（Digital Trendsの報道で確認、Meta公式のMuse 2のページは未確認）。Seedance 2.6は続報があり、新たに確認した2本の記事には解像度の記載がなく、12月19日号の「Flagshipはネイティブ4K」は確認が取れていません。催しは、岐阜燈光物語2027（1月30日〜2月28日）を一覧に加えました。",
+ "items": [
+  {
+   "id": "20261220-01",
+   "cat": "genai",
+   "top": true,
+   "hero": true,
+   "title": "Meta、Muse Video 2とImage 2を公開。1本最大30秒",
+   "summary": "Digital Trendsによると、Metaは12月16日に動画生成のMuse Video 2と画像のMuse Image 2を発表しました。動画は1本あたり最大30秒で、動きに合わせた音が付きます。参照画像や参照動画でキャラクターと画風を保てるほか、1回の依頼から複数シーンを作ってつなぐこと、クリップの延長、複数回のやり取りでの編集に対応するとされます。MuseとMeta APIで順次提供とされ、解像度、料金、提供国は記事に書かれていません。",
+   "memo": "参照つき生成と延長は、カットをまたぐ一貫性が要る案件で試す価値があります。解像度が未公表なので、納品用途に使えるかは仕様の公開を待って判断してください。",
+   "source": "Digital Trends",
+   "url": "https://digitaltrends.com/computing/muse-video-2-turns-rough-ideas-into-polished-videos-you-can-keep-refining-with-muse",
+   "published": "2026-12-16",
+   "checked": "secondary",
+   "tag": "",
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Muse-Video-2.jpg?resize=1200%2C630&ssl=1"
+  },
+  {
+   "id": "20261220-02",
+   "cat": "genai",
+   "top": true,
+   "hero": false,
+   "title": "Seedance 2.6 続報。4Kの記載は確認できず",
+   "summary": "12月19日号の続報です。TechNodeとPandailyはどちらも、ByteDanceが12月16日にVolcano EngineのFORCEカンファレンスでSeedance 2.6を発表したと伝えています。FlagshipとFlashの2版で、動画の編集と延長、参照素材の理解が強化されたとされます。ただし、どちらの記事にも解像度の記載はなく、12月19日号で伝えたTestingCatalogの「Flagshipはネイティブ4K」とは確認できていません。TechNodeは「今週中に提供し、APIは後続」、Pandailyは「APIは近日公開」と書き、日付と料金はどちらにもありません。Seedance 3.0は2027年の春節ごろの見込みと、TechNodeは伝えています。",
+   "memo": "4Kで納品する想定の案件では、公式の仕様が出るまで前提にしないでください。",
+   "source": "TechNode",
+   "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+   "published": "2026-12-16",
+   "checked": "secondary",
+   "tag": ""
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：映像・画像・3Dの新しい基盤モデルは、Muse Video 2・Image 2のほかには確認できませんでした。thursdai.newsの12月の一覧は12月17日までで、12月18〜20日の項目はありませんでした（末尾の一部は要約での確認）。",
+  "FLUX 3.1 Video（12月9日）、Nano Banana 3（12月8日）、Midjourney V9（12月9日）、HappyWan（12月7日）：一覧に載っていますが、7日より前のため記事にしていません。",
+  "12月17日の発表：Mistral 5 FlashとNano（オープンウェイト）、SalesforceのKoa Decisions、Thinking MachinesのInkling Interaction、AnthropicのClaude Conjecturesが一覧にありました。映像・3D制作向けではないため記事にしていません。",
+  "Kling / Google Veo / Runway / MiniMax H3 / Wan：検索で直近の新しい発表は確認できませんでした。Kling 4.5 Previewは12月17日号で掲載済みです。",
+  "After Effects / Premiere Pro / TouchDesigner / ComfyUI / Blender：検索に出たのは1月・6月の記事で、12月の新しい更新は確認できませんでした。",
+  "チームラボ / ネイキッド / WOW / 一旗 / ライゾマティクス / Moment Factory / d'strict：検索では直近の新しい発表を確認できませんでした。チームラボの検索結果は2022〜2025年の報道発表でした。",
+  "国内の投影：検索に出たのは、登録済みの大阪市中央公会堂と松本城の催しでした。岐阜燈光物語2027は新しく一覧に加えました。",
+  "立花幻想夜 / 福厳寺：検索に新しい情報は出ませんでした。福岡の年末年始は、登録済みの福岡タワーのページが出ただけです。",
+  "イベント一覧：岐阜燈光物語2027を追加し、終了日が14日前になったTokyo Immersive Film Festival 2026（12月6日終了）を外しました。"
+ ],
+ "limits": "検索は上限の12回、ページ取得は6回のうち6回を使いました（取得は別のエージェント経由で、いずれも保存済みの控えです）。Muse Video 2・Image 2は、Digital Trendsの記事だけで確認しました。ai.meta.comで開いたページは7月のMuse初回発表で、Muse 2は載っていませんでした。Metaの公式発表、解像度、料金、提供国は未確認です。発表は12月16日で、48時間より前ですが、未掲載のため載せました。Seedance 2.6はTechNodeとPandailyの記事で確認し、ByteDanceとVolcano Engineの公式の発表は開いていません。TechNodeは中国語メディアifanrの記事を引いています。12月19日号のネイティブ4Kの記載は、今回の2本では確認できず、TestingCatalogの記事との食い違いは解消していません。thursdai.newsの一覧は12月19日4:35（UTC）の控えで、末尾の約3分の1は要約での確認です。岐阜燈光物語2027は旅行サイトの記事（10月23日付）で確認し、主催側の公式サイト（gifulightstory.com）は開いていません。チケットの購入方法は「後日案内」とされています。映像生成AI各社、After Effects、Premiere Pro、TouchDesigner、ComfyUI、Blenderの公式の最新情報、各スタジオの公式の新着、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。画像：Muse Video 2の記事と岐阜燈光物語のものは、ページに指定されていたURLを使っていて、画像そのものは見ていません。Seedance 2.6のPandailyの画像は、ページの注記で公式画像ではないとされていたため使っていません。"
+}

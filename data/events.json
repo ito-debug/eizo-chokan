@@ -46,21 +46,6 @@
    "updatedAt": "2026-11-24T22:59:14.000Z"
   },
   {
-   "id": "tokyo-immersive-film-festival-2026",
-   "title": "Tokyo Immersive Film Festival 2026",
-   "kind": "映画祭",
-   "area": "kanto",
-   "place": "東京大学 生産技術研究所 S棟ホール・ギャラリー",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "summary": "東京大学生産技術研究所と東京藝術大学大学院映像研究科などが共催するイマーシブ映画祭です。東京大学の公式ページ（10月21日掲載、11月17日更新、12月3日に確認）では、会期の表記は12月4日（金）11時から6日（日）19時30分までで、各日の時間帯の記載はありません。入場は無料で事前予約制、申込の受付は12月6日までです。今年のカンヌ国際映画祭のイマーシブ部門グランプリ作品「KATABASIS」の上映と、監督Ugo Arsac氏の来日が決まったとあり、ヴェネツィア国際映画祭の出品作や東京藝術大学の作品も上映予定とされています（作品の一覧は書かれていません）。映画祭の公式サイト（tokyoimmersive.com）は、今回は開けておらず、読めていません。",
-   "source": "東京大学（共催）公式ページ",
-   "url": "https://www.u-tokyo.ac.jp/focus/ja/events/z0205_00241.html",
-   "checked": "primary",
-   "addedAt": "2026-11-14T02:20:00.000Z",
-   "updatedAt": "2026-12-02T23:00:46.000Z"
-  },
-  {
    "id": "tachibana-gensouya-fukugonji",
    "title": "立花幻想夜 －福厳寺プロジェクションマッピング－",
    "kind": "上映",
@@ -554,6 +539,23 @@
    "image": "https://www.crossroadfukuoka.jp/storage/tourism_attractions/17459/responsive_images/WFnliedpF6s9JS8frBMT08ktjF9PGFOt9TXYTH8Q__660_440.png",
    "addedAt": "2026-12-18T22:53:13.000Z",
    "updatedAt": "2026-12-18T22:53:13.000Z"
+  },
+  {
+   "id": "gifu-akari-monogatari-2027",
+   "title": "岐阜燈光物語 2027",
+   "kind": "ライトフェスティバル",
+   "area": "japan",
+   "place": "岐阜公園・正法寺（岐阜市）",
+   "start": "2027-01-30",
+   "end": "2027-02-28",
+   "deadline": "",
+   "summary": "岐阜公園の信長公居館跡の庭園石垣へのプロジェクションマッピングと、岐阜和傘・岐阜提灯を使った光の演出、正法寺の岐阜大仏のライトアップです。雲海の演出は今回が初めてとされます。時間は17:30〜21:00（最終入場20:30）。料金は大人が平日1,100円（前売）・1,200円（当日）、土日祝は1,300円（前売）・1,400円（当日）で、前売は2027年1月29日まで、購入方法は後日案内とされています。旅行サイトの記事（10月23日付）での確認で、主催の岐阜ナイトビュー事業実行委員会の公式サイトは開いておらず、公式での確認が必要です。制作は一旗とされます。",
+   "url": "https://www.haveagood-holiday.com/zh-TW/articles/gifu-akari-monogatari-2027",
+   "source": "haveagood-holiday（旅行情報サイト）",
+   "checked": "secondary",
+   "image": "https://assets.hldycdn.com/718da9c2-b856-420d-8e08-da883554a093.jpeg",
+   "addedAt": "2026-12-19T22:53:00.000Z",
+   "updatedAt": "2026-12-19T22:53:00.000Z"
   }
  ]
 }
