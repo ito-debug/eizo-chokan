@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-21T22:53:10.000Z",
+ "lead": "中国の映像生成各社の新モデルをまとめたGlobal Timesの記事（12月18日付）で、HappyWanは1回45秒、PixVerse V7は60秒をうたい、Seedance 2.6のFlagship版はネイティブ4K対応とされています。12月19日号のネイティブ4K（TestingCatalog）は、この記事が2つ目の情報源になりましたが、ByteDance公式は未確認です（12月20日号のTechNode記事には解像度の記載がありませんでした）。直近48時間の新しい大型発表は確認できませんでした。催しは、ロンドンのCanary Wharf Winter Lights 2027（1月19〜30日）とBristol Light Festival 2027（2月18〜27日）を一覧に加え、終了日が14日前になったFête des Lumières 2026を外しました。",
+ "items": [
+  {
+   "id": "20261222-01",
+   "cat": "genai",
+   "top": true,
+   "hero": true,
+   "title": "中国勢の映像生成、45〜60秒の競争へ。Seedance 2.6は4K報道",
+   "summary": "Global Timesの記事（12月18日付、People's Daily Online転載）が、中国各社の新モデルをまとめています。Alibabaの HappyWan は12月8日公開で、1回45秒、最大70点（画像50・動画10・音声10）の入力に対応するとされます。Kling 4.5 Previewも45秒、PixVerse V7は60秒をうたっています。Seedance 2.6のFlagship版は720p・1080p・ネイティブ4K、Flash版は720p・1080pで、APIは「近日公開」とされ、料金は記事にありません。",
+   "memo": "長尺や4Kを実案件で使えるかは、API公開と料金しだいです。Seedance 2.6のAPIは時期未定なので、納品仕様に入れるのは公開後に確認してからにしてください。",
+   "source": "Global Times（People's Daily Online転載）",
+   "url": "https://en.people.cn/n3/2026/1218/c90000-20530770.html",
+   "published": "2026-12-18",
+   "checked": "secondary",
+   "tag": ""
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：映像・画像・3Dの新しい基盤モデルで、12月18〜22日の発表は確認できませんでした。nocode.mbaの12月の一覧（取得した控えには日付なし、5件で映像・制作系の項目なし）とthursdai.newsの一覧（最新は12月17日、控えは12月21日取得）で見た範囲です。",
+  "Meta Muse Video 2・Image 2（12月16日）：12月20日号で掲載済みです。thursdai.newsの一覧では、動画は720p、4〜30秒、音つきで$0.08/s、画像は1枚$0.01（発表時）とされています。公式は未確認です。",
+  "HappyWan（12月8日）とPixVerse V7：12月20日号・21日号の「確認したが載せなかったもの」にありました。今号のGlobal Timesの記事で、尺などの仕様を確認できたため、ヒーロー記事に含めました。MAGI-2（Sand.ai、11月25日、1080pで30秒・音声つきとされます）も同記事に出ていますが、7日より前のため単独では載せません。",
+  "Kling / Google Veo / Runway / MiniMax H3 / Wan：検索で直近の新しい発表は確認できませんでした。検索に出たのはKling 3.0・Gemini Omni 1.1などの過去の記事でした。",
+  "OpenAI / Google / Anthropic の大型モデル：映像・3D制作に影響する新しい発表は確認できませんでした。検索に出たBlenderとの連携の記事は、GPT-6.3 Astra（12月13日号で掲載済み）などの過去の話題でした。",
+  "After Effects / Premiere Pro / TouchDesigner / ComfyUI / Blender：検索に出たのは1月〜10月の記事で、12月の新しい更新は確認できませんでした。",
+  "チームラボ / ネイキッド / WOW / 一旗 / ライゾマティクス / Moment Factory / d'strict：検索では直近の新しい発表を確認できませんでした。Moment Factoryは既出のAncestra Luminaなどの過去記事が中心でした。",
+  "福岡・九州：検索に出たのは登録済みの福岡城跡 光ノ祭、立花幻想夜（クロスロードふくおかのページ）などで、新しく追加できるものは確認できませんでした。キャナルシティ博多のAIプロジェクションマッピングの記事は2017年のもので、対象外です。立花幻想夜 / 福厳寺も新しい情報は出ませんでした。",
+  "その他の海外：Bristol Light FestivalとCanary Wharf Winter Lightsを追加しました。ほかに検索に出たロンドンのVibrance、キャンベラのEnlighten 2027、ケープタウンのLumenocityなどは、日程・内容を開いて確認していないため載せていません。",
+  "イベント一覧：Canary Wharf Winter Lights 2027とBristol Light Festival 2027を追加し、終了日が14日前（12月8日）になったFête des Lumières 2026を外しました。"
+ ],
+ "limits": "検索は上限の12回、ページ取得は6回のうち6回を使いました（取得は別のエージェント経由で、いずれも保存済みの控えで、取得日時は12月21日4〜6時（UTC）前後のものが中心です。12月21〜22日の発表は控えに入っていない可能性があります）。ヒーロー記事は、Global Timesの記事（People's Daily Online転載）だけで確認しました。ベンチマーク（Artificial AnalysisのEloなど）や各社の仕様はベンダー・アナリストの主張で、記事は独自に検証していません。Seedance 2.6の発表日は、記事に「水曜日」とだけあり、12月16日は推定です。Kling 4.5 PreviewとPixVerse V7の日付も曜日のみで、ByteDance・Alibaba・Kuaishou・PixVerseの公式の発表は開いていません。Seedance 2.6のネイティブ4KはTestingCatalogとこの記事の2媒体の記載ですが、公式では未確認です。nocode.mbaの一覧は各項目に日付がなく、新しさを判断できませんでした。thursdai.newsの一覧は約3分の1が要約での確認です。Canary Wharf Winter Lights 2027は2026年10月8日付のSecret Londonの記事、Bristol Light Festival 2027は2026年5月20日付（5月27日更新）のVisit Westの記事で確認しました。どちらも主催側の公式サイトは開いておらず、開催時間と作家は未確認です（Canary Wharfの作家は1月に発表予定とされています）。映像生成AI各社、After Effects、Premiere Pro、TouchDesigner、ComfyUI、Blenderの公式の最新情報、各スタジオの公式の新着、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。画像：イベント2件は、ページのog:imageに指定されていたURLです。画像そのものは見ておらず、人物写真でないことはページの記載（Canary Wharfは本文画像の説明、Bristolはファイル名）からの推測です。ヒーロー記事は、記事の画像が「AI生成画像」と注記されるだけで内容が確認できず、og:imageもなかったため、画像を付けていません。"
+}

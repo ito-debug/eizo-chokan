@@ -137,21 +137,6 @@
    "updatedAt": "2026-11-25T22:55:16.000Z"
   },
   {
-   "id": "fete-des-lumieres-2026",
-   "title": "Fête des Lumières 2026（リヨン光の祭典）",
-   "kind": "ライトフェスティバル",
-   "area": "overseas",
-   "place": "フランス・リヨン",
-   "start": "2026-12-05",
-   "end": "2026-12-08",
-   "summary": "リヨン市の公式ページに、会期は2026年12月5日〜8日（4夜）、市内の広場や象徴的な場所に27作品と書かれています。12月5日（日本時間）に同ページを確認したところ、労働争議の影響で5〜8日はTCL（公共交通）の運行が乱れるとの告知がありました。点灯は5日・7日・8日が19:00〜23:00、6日が18:00〜22:00と、Lyon Mag（11月4日付、11月6日更新）とLightZoom Lumière（11月19日公開、12月上旬に更新）に書かれています（公式の同ページに点灯時間の記載はありません）。会場は20か所で、Pôle Pixel（ヴィルールバンヌ）の360度投影作品「Saint-Saëns, le Carnaval immersif」は2027年1月3日までとされています。200万人近い来場が見込まれると報じられています。",
-   "source": "リヨン市 公式",
-   "url": "https://www.lyon.fr/node/952681",
-   "checked": "primary",
-   "addedAt": "2026-11-14T02:20:00.000Z",
-   "updatedAt": "2026-12-04T22:55:35.000Z"
-  },
-  {
    "id": "winter-light-fantasy-fukuoka-2026",
    "title": "WINTER LIGHT FANTASY ILLUMINATION",
    "kind": "イルミネーション",
@@ -573,6 +558,40 @@
    "image": "https://www.metro.tokyo.lg.jp/documents/45925314/287514160/20261218_13_02.png/65987fd7-5b8b-96d3-64cb-9e8d35e2290c?version=1.0&t=1797560858337&imagePreview=1",
    "addedAt": "2026-12-20T22:58:02.000Z",
    "updatedAt": "2026-12-20T22:58:02.000Z"
+  },
+  {
+   "id": "canary-wharf-winter-lights-2027",
+   "title": "Canary Wharf Winter Lights 2027「RE(IMAGINE)」",
+   "kind": "ライトフェスティバル",
+   "area": "overseas",
+   "place": "Canary Wharf（ロンドン）",
+   "start": "2027-01-19",
+   "end": "2027-01-30",
+   "deadline": "",
+   "summary": "ロンドンのCanary Wharf Groupが開く光のアート展で、Secret London（2026年10月8日付）は11回目と伝えています。テーマは「RE(IMAGINE)」で、新作の委嘱作品と英国初公開の作品が含まれるとされ、入場は無料です。作家の発表は2027年1月の予定とされ、開催時間と作家は未確認です。主催の公式サイト（canarywharf.com）は開いておらず、確認が必要です。",
+   "url": "https://secretldn.com/canary-wharf-winter-lights-2027/",
+   "source": "Secret London",
+   "checked": "secondary",
+   "image": "https://offloadmedia.feverup.com/secretldn.com/wp-content/uploads/2026/10/08132711/2.jpg",
+   "addedAt": "2026-12-21T22:53:10.000Z",
+   "updatedAt": "2026-12-21T22:53:10.000Z"
+  },
+  {
+   "id": "bristol-light-festival-2027",
+   "title": "Bristol Light Festival 2027",
+   "kind": "ライトフェスティバル",
+   "area": "overseas",
+   "place": "ブリストル（英国）",
+   "start": "2027-02-18",
+   "end": "2027-02-27",
+   "deadline": "",
+   "summary": "ブリストルの光の祭典で、Visit Westの記事（2026年5月20日付）は2027年2月18〜27日の10日間と伝えています。主催はBristol BIDで、7回目とされ、英国有数の無料の光の祭典と紹介されています。2026年の回にはプロジェクションマッピングを含む大型作品10点があったとされます。2027年の会場、作家、開催時間は記事になく未確認で、公式サイトの確認が必要です。",
+   "url": "https://www.visitwest.co.uk/news/post/bristol-light-festival-2027/",
+   "source": "Visit West",
+   "checked": "secondary",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/bristol/Swing_Song_Credit_Andre_Pattenden_f83691a7-e64a-4058-86d8-d30c3ac3c12f.jpg",
+   "addedAt": "2026-12-21T22:53:10.000Z",
+   "updatedAt": "2026-12-21T22:53:10.000Z"
   }
  ]
 }
