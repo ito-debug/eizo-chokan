@@ -609,6 +609,39 @@
    "image": "https://media.timeout.com/images/106457213/image.jpg",
    "addedAt": "2026-12-22T22:52:13.000Z",
    "updatedAt": "2026-12-22T22:52:13.000Z"
+  },
+  {
+   "id": "snowfish-sapporo-2027",
+   "title": "SNOWFISH（ENESS、さっぽろ白いイルミネーション 中島公園会場）",
+   "kind": "ライトフェスティバル",
+   "area": "japan",
+   "place": "札幌市 中島公園（さっぽろホワイトイルミネーション 中島公園会場）",
+   "start": "2027-01-09",
+   "end": "2027-01-28",
+   "deadline": "",
+   "summary": "旅行サイトHoliday Travelの記事（2026年10月22日付）によると、オーストラリアのアート＆テクノロジースタジオENESSが、札幌国際芸術祭2027（SIAF2027）の関連会場として、2027年1月9〜28日に新作「SNOWFISH」を展示します。大きなバルーンの生き物が並び、来場者の動きに合わせて光と音が変わります。デザインの過程にAI処理を使ったとされ、記事は世界初公開と伝えています。投影の記載はありません。開催時間と料金は記事になく、SIAFの公式ページでの確認が必要です。",
+   "url": "https://www.haveagood-holiday.com/en/articles/siaf-2027-eness-sapporo-white-illumination-nakajima-park",
+   "source": "Holiday Travel",
+   "checked": "secondary",
+   "image": "https://assets.hldycdn.com/b262ba5c-489a-466b-babc-eb94689f1ceb.jpeg",
+   "addedAt": "2026-12-24T22:53:43.000Z",
+   "updatedAt": "2026-12-24T22:53:43.000Z"
+  },
+  {
+   "id": "enlighten-canberra-2027",
+   "title": "Enlighten Festival 2027（キャンベラ）",
+   "kind": "ライトフェスティバル",
+   "area": "overseas",
+   "place": "キャンベラ（オーストラリア）National Triangle",
+   "start": "2027-02-26",
+   "end": "2027-03-08",
+   "deadline": "",
+   "summary": "Region Canberraの記事（2026年12月2日付）によると、キャンベラのNational Triangleで2027年2月26日〜3月8日に開く光の祭典です。National Portrait GalleryのDel Kathryn Barton、National Gallery of Australia外壁のMargaret Dodd、National LibraryのTodd Fullerなど、各施設の建物に作家の映像を投影します。国会議事堂では、全国の小学5・6年生の作品1,600点超を使った映像で、国会100年を記念します。3月7日のSymphony in the Parkは無料の演奏会です。投影作品の料金と予約の情報は記事になく、全体のプログラムは1月に発表予定で、公式サイトでの確認が必要です。",
+   "url": "https://region.com.au/enlighten-2027-to-bring-eastern-rosellas-storybook-inspired-journeys-and-vera-blue-to-the-national-triangle/1019869/",
+   "source": "Region Canberra",
+   "checked": "secondary",
+   "addedAt": "2026-12-24T22:53:43.000Z",
+   "updatedAt": "2026-12-24T22:53:43.000Z"
   }
  ]
 }
