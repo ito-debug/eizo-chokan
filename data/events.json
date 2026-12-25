@@ -642,6 +642,23 @@
    "checked": "secondary",
    "addedAt": "2026-12-24T22:53:43.000Z",
    "updatedAt": "2026-12-24T22:53:43.000Z"
+  },
+  {
+   "id": "napa-lighted-art-festival-2027",
+   "title": "Napa Lighted Art Festival（ナパ、2027年開催か）",
+   "kind": "ライトフェスティバル",
+   "area": "overseas",
+   "place": "ダウンタウン・ナパ（米カリフォルニア州）",
+   "start": "2027-01-16",
+   "end": "2027-02-14",
+   "deadline": "",
+   "summary": "DoNapaのブログ記事によると、ナパ中心街で1月16日〜2月14日の約5週間に開く、無料で歩いて回る光のアート展です。ナパ川沿いのNapa Riverfront、Veterans Memorial Park、Oxbow Districtなどに作品が並び、最初の9夜は3つのランドマーク建築に投影作品が映されます。記事の見出しは「2027」ですが、本文の一部とURLは「2026」の表記で、日付にも年がありません。更新日が2026年11月11日なので2027年開催と読みましたが、公式での確認が必要です。",
+   "url": "https://donapa.com/blog/experience-the-magic-of-the-2026-napa-lighted-art-festival-in-downtown-napa/",
+   "source": "DoNapa",
+   "checked": "secondary",
+   "image": "https://donapa.com/wp-content/uploads/2025/12/Picture1.jpg",
+   "addedAt": "2026-12-25T22:52:46.000Z",
+   "updatedAt": "2026-12-25T22:52:46.000Z"
   }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-25T22:52:46.000Z",
+ "lead": "Runway公式ページで、Seedance 2.6が提供中と表示されています。1回4〜30秒、720p・1080p・4K、画像・動画・音声の参照、音声の同時生成に対応し、APIでも使えるとされます。開始日と料金はページに書かれていません（モデル自体の発表は12月16日で掲載済みです）。ComfyUIは12月20日の更新で、3D生成のHi3D 3.0やSeedance 2.6 Flashなどを加えました。催しは、米ナパの「Napa Lighted Art Festival」（1月16日〜2月14日、開催年は要確認）を一覧に加えました。",
+ "items": [
+  {
+   "id": "20261226-01",
+   "cat": "genai",
+   "top": true,
+   "hero": true,
+   "title": "RunwayでSeedance 2.6が使用可能に。最大4K・30秒",
+   "summary": "Runway公式のSeedance 2.6のページに、提供中であることが示されています。1回の生成は4〜30秒、解像度は720p・1080p・4Kで、画像・動画・音声を参照に使えます（動画・音声は参照の合計がそれぞれ30秒まで）。映像と同時にセリフ・効果音・環境音も生成され、音声はオフにできます。Runwayのアプリ（Tool・Create・Workflows・Agent）とRunway APIの両方で使えるとされます。",
+   "memo": "4K納品の案件では試す価値があります。ただしページに料金とクレジット消費の記載がないため、本番で使う前にRunwayの料金ページで確認が必要です。",
+   "source": "Runway",
+   "url": "https://runway.com/product/seedance-2.6",
+   "published": "",
+   "checked": "primary",
+   "tag": "新情報（Runwayでの提供）",
+   "image": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/seedance-2-6-share-52c93120-8859-4888-893e-3a14482ddf74.jpg"
+  },
+  {
+   "id": "20261226-02",
+   "cat": "tools",
+   "top": true,
+   "hero": false,
+   "title": "ComfyUI、12月20日の更新でHi3D 3.0とSeedance 2.6 Flashを追加",
+   "summary": "ComfyUIの公式更新情報（12月20日付の3件）によると、Partner Nodesに画像や複数視点から3Dモデルを作るHi3D 3.0が加わりました。Seedance 2.5・2.6、Seed3D 3.0、Kling 4.5、PixVerse V7などの料金表も更新されましたが、金額はページに書かれていません。Routerには、Claude Opus 5.6・Sonnet 5.6、Seedance 2.6 Flash、Black Forest LabsのVideo Upscale V2などが入り、GPT Image 1.5は外れました。Comfy Desktop 1.3.0では、最近使ったワークフローを開くRecentsページが付きました。",
+   "memo": "Routerから外れたGPT Image 1.5をワークフローで使っている場合は、差し替えが必要です。更新情報の最新の週は「12月23日まで進行中」と表示されており、内容が増える可能性があります。",
+   "source": "ComfyUI Docs",
+   "url": "https://docs.comfy.org/whats-new",
+   "published": "2026-12-20",
+   "checked": "primary",
+   "tag": ""
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：thursdai.newsの12月の一覧（12月24日23:00 UTC取得の控え）は最新が12月17日で、12月20日以降の項目はありませんでした。検索の見出しも、掲載済みの12月21日の発表（GPT-Ada、Opus 5.6・Sonnet 5.6）が中心で、直近48時間の新しい大型発表は確認できませんでした。",
+  "12月7〜11日の発表（FLUX 3.1 Video、Midjourney V9、Nano Banana 3、HappyWan）：一覧で見ましたが、直近48時間・1週間の範囲外のため載せていません。",
+  "Google Veo / Gemini Omni：検索に出たのは5月の記事で、新しい発表は確認できませんでした。",
+  "Kling / MiniMax H3 / Wan：新しい発表は確認できませんでした。Seedance 2.6とRunwayの件は本号に載せています。",
+  "After Effects / Premiere Pro：検索に出たのは1月・6月・9月のAdobe関連の記事で、12月の更新は確認できませんでした。TouchDesigner / Blenderは、今回は検索に当たる記事がありませんでした。",
+  "チームラボ：press ページ（12月24日23:46 UTC取得の控え）の新しい項目は、京都の茶寮「一滴庵」の掲載記事（最新は12月15日付）だけで、すでに一覧にあります。新しい展示の告知は見当たりませんでした。ネイキッド / WOW / ライゾマティクス / 一旗 / Moment Factory / d'strict：検索では直近の新しい発表を確認できませんでした。",
+  "高輪ゲートウェイシティの「Takanawa Light Journey」：記事で確認できた日程は2026年2月5〜11日で、すでに終了しているため載せていません。",
+  "福岡・九州：検索に出たのは2025年の催しや登録済みの催しのページで、新しく追加できるものはありませんでした。",
+  "イベント一覧：Napa Lighted Art Festivalを追加しました。終了日が14日以上前のものはなく、外したものはありません（吉野ヶ里 光の響は12月13日終了で、次回の号で対象になります）。"
+ ],
+ "limits": "検索は11回、ページ取得は6回のうち6回を使いました（取得は別のエージェント経由で、保存済みの控えです）。Runwayのページは12月24日22:53（UTC）、thursdai.newsは12月24日23:00（UTC）、チームラボのpressページは12月24日23:46（UTC）の取得で、その後の更新は入っていない可能性があります。Runwayのページは要約での確認で、提供開始日、料金、クレジット消費の記載がなく、記事の日付（published）は空にしています。Seedance 2.6の4K・30秒など仕様は、ページの記載をそのまま写しており、動かしての確認はしていません。ComfyUIのページは約72,000字のうち約40,000字までが原文で、書いたのは原文で確認できた12月20日の3件と見出しです。更新情報の最新の週が「12月23日まで進行中」と表示されているため、内容は増える可能性があります。Napa Lighted Art Festivalは、DoNapa（ナパ中心街の団体）のブログ記事だけで確認しました。見出しは2027年、本文の一部とURLは2026年の表記で、日付（1月16日〜2月14日）にも年がありません。記事の更新日が2026年11月11日であることから2027年と読みましたが、公式での確認が必要で、checkedはsecondaryにしています。「プロジェクションマッピング」という語は記事になく、投影作品と書かれています。立花幻想夜 / 福厳寺は今回は検索していません。映像生成AI各社、TouchDesigner、Blenderの公式の最新情報、各スタジオの公式の新着、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。画像：Runwayのものは、ページのog:imageに指定されていたURLです。画像そのものは見ておらず、人物写真でないことは、alt文が商品名であることからの推測です。Napaのものは、記事のog:imageで、記事では虹色のアーチ型作品の画像とされています。ComfyUIは、og:imageをたずねていないため画像を付けていません。"
+}
