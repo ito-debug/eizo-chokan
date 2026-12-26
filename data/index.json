@@ -1,6 +1,16 @@
 {
  "issues": [
   {
+   "date": "2026-12-27",
+   "lead": "制作ツールでは、Beebleが、プロンプトでVFX・編集・コンポジットを進める「Beeble Agent」を出しました（Newsshooterの12月18日付の記事で確認）。Nuke、DaVinci Resolve、Blenderと連携するとされますが、開始日と料金の金額は記事にありません。催しは、ダブリンの「Dublin Winter Lights」（2027年1月11日〜2月1日、市庁舎に初のビデオマッピング）を一覧に加え、Napa Lighted Art Festivalは2027年1月16日〜2月14日と確認できました。映像生成AIの新しい発表と、12月22日以降の大きなAI発表で映像・3D制作に関わるものは確認できませんでした。",
+   "counts": {
+    "genai": 0,
+    "spatial": 2,
+    "tools": 1,
+    "studio": 0
+   }
+  },
+  {
    "date": "2026-12-26",
    "lead": "Runway公式ページで、Seedance 2.6が提供中と表示されています。1回4〜30秒、720p・1080p・4K、画像・動画・音声の参照、音声の同時生成に対応し、APIでも使えるとされます。開始日と料金はページに書かれていません（モデル自体の発表は12月16日で掲載済みです）。ComfyUIは12月20日の更新で、3D生成のHi3D 3.0やSeedance 2.6 Flashなどを加えました。催しは、米ナパの「Napa Lighted Art Festival」（1月16日〜2月14日、開催年は要確認）を一覧に加えました。",
    "counts": {

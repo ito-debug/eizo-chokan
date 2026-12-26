@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-26T22:52:44.000Z",
+ "lead": "制作ツールでは、Beebleが、プロンプトでVFX・編集・コンポジットを進める「Beeble Agent」を出しました（Newsshooterの12月18日付の記事で確認）。Nuke、DaVinci Resolve、Blenderと連携するとされますが、開始日と料金の金額は記事にありません。催しは、ダブリンの「Dublin Winter Lights」（2027年1月11日〜2月1日、市庁舎に初のビデオマッピング）を一覧に加え、Napa Lighted Art Festivalは2027年1月16日〜2月14日と確認できました。映像生成AIの新しい発表と、12月22日以降の大きなAI発表で映像・3D制作に関わるものは確認できませんでした。",
+ "items": [
+  {
+   "id": "20261227-01",
+   "cat": "tools",
+   "top": true,
+   "hero": true,
+   "title": "Beeble Agent、プロンプトでVFX・編集・合成を行う制作環境",
+   "summary": "Beebleが、プロンプトでVFX・編集・コンポジットを進める「Beeble Agent」を出しました。Newsshooterの記事（12月18日付）によると、AIモデルと、タイムライン、ノードコンプ（EXR・ACES）、3Dステージ、モーショングラフィックスの各環境を一体にしたものです。Nuke、DaVinci Resolve、Blenderと連携し、Premiere Pro・Final Cut Pro・CapCutの編集を取り込めるとされます。ProResとEXRに対応します。",
+   "memo": "素材の環境や照明を差し替えるSwitchX、ライティング用のパス抽出（SwitchLight）などをエージェント経由で呼べるなら、背景合成の前処理に試せます。開始日と料金の金額は記事にないため、使う前にBeeble公式で確認が必要です。",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/18/beeble-agent/",
+   "published": "2026-12-18",
+   "checked": "secondary",
+   "tag": "新規（制作ツールとAIエージェント）",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Beeble-Agent-01-ui-workflow-hybrid-filmmaking.jpeg"
+  },
+  {
+   "id": "20261227-02",
+   "cat": "spatial",
+   "top": false,
+   "hero": false,
+   "title": "Dublin Winter Lights、2027年1月11日〜2月1日。市庁舎に初のビデオマッピング",
+   "summary": "ダブリン市議会が確認したとして、Travel Extraが12月24日付で伝えています。市中心部とリフィー川沿いの24か所以上で、光の展示と投影を行います。市庁舎の正面全体を使う初のビデオマッピングのほか、24台のレーザーを環状に並べる作品、トリニティ・カレッジの鐘楼への投影があります。今年は一部の日に生のショーを加えるとされます。",
+   "memo": "",
+   "source": "Travel Extra",
+   "url": "https://www.travelextra.ie/dublin-winter-lights-festival-returns-in-january-2027/",
+   "published": "2026-12-24",
+   "checked": "secondary",
+   "tag": "新規（催し）"
+  },
+  {
+   "id": "20261227-03",
+   "cat": "spatial",
+   "top": false,
+   "hero": false,
+   "title": "Napa Lighted Art Festival、2027年1月16日〜2月14日と確認",
+   "summary": "12月26日号では年が未確認でした。Visit Napa Valleyのページに「2027」と明記され、1月16日〜2月14日にダウンタウン・ナパで開くと確認できました。無料で、時間は金・土が18〜22時、日〜木が18〜21時です。最初の9夜は、ダウンタウンの建物3棟に投影作品を映します。参加作家にSquidsoupなどが挙がっています。",
+   "memo": "",
+   "source": "Visit Napa Valley",
+   "url": "https://www.visitnapavalley.com/events/annual-events/napa-lighted-art-festival/?gad_source=1",
+   "published": "",
+   "checked": "secondary",
+   "tag": "更新（年の確認）"
+  }
+ ],
+ "quiet": [
+  "大きなAI発表：nocode.mbaの12月の一覧（12月26日更新の表記）で12月22日以降は3件でした。12月22日のMoonshot AIのKimi K3.2 Flash、12月24日のTencentのHy4.1 flash、12月26日のAnt GroupのLing-3.3-flashです。いずれも画像・動画の入力に対応する、またはテキスト・コード向けのモデルで、映像・3Dの生成には関係しないため載せていません。thursdai.newsの12月の一覧は最新が12月17日で、12月18日以降の項目はありませんでした。",
+  "映像生成AI各社（Kling / Google Veo・Gemini Omni / Runway / Seedance / MiniMax H3 / Wan）：検索に出たのは12月14日のKling 4.5 Preview（掲載済み）と5月のGemini Omniの記事などで、直近48時間の新しい発表は確認できませんでした。",
+  "After Effects / Premiere Pro / TouchDesigner / Blender：検索に出たのは1月のAdobeの発表や過去のリリースノートで、12月の新しい更新は確認できませんでした。ComfyUIも、12月26日号で載せた12月20日の更新のほか新しいものは確認できませんでした。",
+  "チームラボ / ネイキッド / WOW / ライゾマティクス / 一旗 / Moment Factory / d'strict：検索に出たのは過去の報道発表で、直近の新しい発表は確認できませんでした。",
+  "立花幻想夜 / 福厳寺：検索に出たのは登録済みのCROSSROAD FUKUOKAのページで、新しい情報は確認できませんでした。福岡・九州で新しく追加できる催しも確認できませんでした。",
+  "東京：TOKYO LIGHTS 2027（5月22〜30日、作品募集は1月31日まで）の検索結果が出ましたが、登録済みの内容で、新しい情報は確認できませんでした。",
+  "Dublin Winter Lights以外の海外の催し：検索に出たCanary Wharf、Bristol、Enlighten Canberraは登録済みです。LiLu Light Festival Lucerneは検索結果に出ただけで、開いて確認していないため載せていません。"
+ ],
+ "limits": "検索は標準モードで12回、ページ取得は6回のうち5回を使いました（取得は別のエージェント経由です）。Beeble Agentの記事は、Newsshooterの保存済みの控え（12月26日8:05 UTC取得）だけで確認しました。記事に発売日と料金の金額はなく、「プロダクションの環境」などの説明は記事の書き方で、Beebleの公式ページは開いていません。記事の日付は12月18日付ですが、メタ情報は12月19日1:57 UTCです。Dublin Winter Lightsは、Travel Extraの記事だけで確認しました。記事は市議会の確認としていますが、公式サイトへのリンクはなく、チケットの有無は記載がありません。記事内の日付表記にも食い違いがあります（公開日時が更新日時より後）。Napaは、Visit Napa Valleyのページ（運営団体DoNapaの公式サイトは開いていません）で確認しました。期間を同ページは「4週間」、DoNapaの記事（12月26日号で参照）は「約5週間」と書いており、食い違っています。日付は1月16日〜2月14日で同じです。映像生成AI各社、スタジオ、TouchDesigner、Blenderの公式の最新情報、各催しの当日の実施状況、X（Twitter）上の発表は確認していません。画像：Beeble Agentの1件だけ、記事のog:imageのURLを付けました。画像そのものは見ておらず、人物写真でないことは、ファイル名とalt文（UIのワークフロー図とみられる）からの推測です。Dublinのog:imageはキャプションが市長の人物写真だったため付けていません。"
+}

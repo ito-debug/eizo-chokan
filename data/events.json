@@ -383,21 +383,6 @@
    "updatedAt": "2026-12-10T04:00:49.000Z"
   },
   {
-   "id": "yoshinogari-hikari-no-hibiki-2026",
-   "title": "吉野ヶ里 光の響",
-   "kind": "イルミネーション",
-   "area": "kyushu",
-   "place": "佐賀県神埼郡吉野ヶ里町・吉野ヶ里歴史公園",
-   "start": "2026-11-28",
-   "end": "2026-12-13",
-   "summary": "開催日は11月28・29日、12月5・6・12・13日だけです。ウォーカープラスのまとめ記事（12月1日付）によると、17:00〜21:00（最終入場20:30）で、南内郭に約8,000個の紙灯籠を並べ、熱気球の夜間係留もあります。料金は記事に載っておらず、公式での確認が必要です。",
-   "url": "https://www.walkerplus.com/article/1461489/",
-   "source": "ウォーカープラス",
-   "checked": "secondary",
-   "addedAt": "2026-12-10T04:00:49.000Z",
-   "updatedAt": "2026-12-10T04:00:49.000Z"
-  },
-  {
    "id": "meihama-kirameki-fantasy-2026",
    "title": "第2回 姪浜煌めきファンタジー",
    "kind": "イルミネーション",
@@ -645,20 +630,36 @@
   },
   {
    "id": "napa-lighted-art-festival-2027",
-   "title": "Napa Lighted Art Festival（ナパ、2027年開催か）",
+   "title": "Napa Lighted Art Festival（ナパ）",
    "kind": "ライトフェスティバル",
    "area": "overseas",
    "place": "ダウンタウン・ナパ（米カリフォルニア州）",
    "start": "2027-01-16",
    "end": "2027-02-14",
    "deadline": "",
-   "summary": "DoNapaのブログ記事によると、ナパ中心街で1月16日〜2月14日の約5週間に開く、無料で歩いて回る光のアート展です。ナパ川沿いのNapa Riverfront、Veterans Memorial Park、Oxbow Districtなどに作品が並び、最初の9夜は3つのランドマーク建築に投影作品が映されます。記事の見出しは「2027」ですが、本文の一部とURLは「2026」の表記で、日付にも年がありません。更新日が2026年11月11日なので2027年開催と読みましたが、公式での確認が必要です。",
-   "url": "https://donapa.com/blog/experience-the-magic-of-the-2026-napa-lighted-art-festival-in-downtown-napa/",
-   "source": "DoNapa",
+   "summary": "Visit Napa Valleyのページに2027年と明記され、1月16日〜2月14日にダウンタウン・ナパで開く、無料で歩いて回る光のアート展です。時間は金・土が18〜22時、日〜木が18〜21時。最初の9夜は、ダウンタウンの建物3棟に投影作品を映します。参加作家にSquidsoup、She Bends、Filip Rocaが挙がっています。期間を同ページは「4週間」、DoNapaの記事は「約5週間」と書いており、食い違っています（日付は同じ）。運営団体DoNapaの公式サイトでの確認が必要です。",
+   "url": "https://www.visitnapavalley.com/events/annual-events/napa-lighted-art-festival/?gad_source=1",
+   "source": "Visit Napa Valley",
    "checked": "secondary",
    "image": "https://donapa.com/wp-content/uploads/2025/12/Picture1.jpg",
    "addedAt": "2026-12-25T22:52:46.000Z",
-   "updatedAt": "2026-12-25T22:52:46.000Z"
+   "updatedAt": "2026-12-26T22:52:44.000Z"
+  },
+  {
+   "id": "dublin-winter-lights-2027",
+   "title": "Dublin Winter Lights 2027（ダブリンの光の祭典）",
+   "kind": "ライトフェスティバル",
+   "area": "overseas",
+   "place": "ダブリン市中心部とリフィー川沿い（アイルランド）",
+   "start": "2027-01-11",
+   "end": "2027-02-01",
+   "deadline": "",
+   "summary": "ダブリン市議会が確認したとして、Travel Extraが12月24日付で伝えています。24か所以上で、光の展示と投影を行います。市庁舎の正面全体を使う初のビデオマッピング、24台のレーザーを環状に並べる作品、トリニティ・カレッジの鐘楼への投影などがあります。テーマは「The Returning Light」。チケットの有無は記事になく、公式サイトでの確認が必要です。",
+   "url": "https://www.travelextra.ie/dublin-winter-lights-festival-returns-in-january-2027/",
+   "source": "Travel Extra",
+   "checked": "secondary",
+   "addedAt": "2026-12-26T22:52:44.000Z",
+   "updatedAt": "2026-12-26T22:52:44.000Z"
   }
  ]
 }
